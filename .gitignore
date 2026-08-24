@@ -1,0 +1,22 @@
+# Dependencies
+nextjs/node_modules/
+
+# Next.js build output and local caches
+nextjs/.next/
+nextjs/out/
+nextjs/output/
+nextjs/.playwright-cli/
+nextjs/*.tsbuildinfo
+
+# Local environment and secrets
+nextjs/.env
+nextjs/.env.*
+!nextjs/.env.example
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+
+# Test and coverage output
+nextjs/coverage/

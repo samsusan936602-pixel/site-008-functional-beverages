@@ -1,0 +1,1 @@
+export { RevealOnScroll as Reveal } from "./animations/RevealOnScroll";

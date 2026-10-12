@@ -1,7 +1,1 @@
-import { NextRequest, NextResponse } from "next/server";
-
-export async function POST(req: NextRequest) {
-  const { email } = await req.json();
-  if (!email) return NextResponse.json({ error: "Email required" }, { status: 400 });
-  return NextResponse.json({ user: { id: `mock-${Date.now()}`, email, name: email.split("@")[0] } });
-}
+import { NextResponse } from "next/server"; export async function POST(){return NextResponse.json({error:"Account services are not available."},{status:503});}

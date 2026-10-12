@@ -1,34 +1,34 @@
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Terms of Service — Tonic", description: "Terms of Service for Tonic functional beverages" };
+export const metadata = { title: "Terms of Service — Vaylen Commerce", description: "Terms of Service for Vaylen Commerce functional beverages" };
 
 export default function TermsPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <div className="copper-bar mb-4" />
       <h1 className="font-[var(--font-display)] text-4xl font-bold text-[var(--navy)] mb-2">Terms of Service</h1>
-      <p className="text-sm text-[var(--text-muted)] mb-8">Last updated: July 30, 2026</p>
+      <p className="text-sm text-[var(--text-muted)] mb-8">Last updated: September 14, 2026</p>
       <div className="prose-legal">
         <h2>1. Acceptance of Terms</h2>
-        <p>By accessing or using tonic.shop, you agree to these Terms of Service. If you do not agree, do not use the site.</p>
+        <p>By accessing or using vaylencommerce.com, you agree to these Terms of Service. If you do not agree, do not use the site.</p>
         <h2>2. Eligibility</h2>
         <p>You must be at least 18 years old and a resident of the United States to place an order.</p>
         <h2>3. Products and Pricing</h2>
         <p>All products are functional beverages and dietary supplements. Product descriptions, ingredients, and specifications are provided for informational purposes. Prices are in USD and subject to change without notice. We reserve the right to limit quantities.</p>
         <h2>4. Orders</h2>
-        <p>Orders are subject to acceptance and availability. We may refuse or cancel any order. If an order is canceled, we will refund the full amount. Order confirmation does not guarantee shipment.</p>
+        <p>Reviewing checkout prepares a pending order. An order is confirmed only after payment capture is verified. Payment reviews and declines do not confirm an order.</p>
         <h2>5. Shipping</h2>
         <p>We ship within the United States only. See our <a href="/shipping" className="link-underline text-[var(--accent)]">Shipping Policy</a> for details.</p>
         <h2>6. Returns and Refunds</h2>
-        <p>We offer a {siteConfig.returnsWindowDays}-day return window. See our <a href="/returns" className="link-underline text-[var(--accent)]">Returns Policy</a> and <a href="/refund" className="link-underline text-[var(--accent)]">Refund Policy</a>.</p>
+        <p>For purchase-related questions, contact support. See our <a href="/returns" className="link-underline text-[var(--accent)]">Returns Policy</a> and <a href="/refund" className="link-underline text-[var(--accent)]">Refund Policy</a>.</p>
         <h2>7. Payment</h2>
-        <p>This is a development preview. No real payment is processed. When fully launched, payment will be handled by PCI-compliant processors (Visa, Mastercard, AMEX, Discover, PayPal, Apple Pay).</p>
+        <p>Prices are in USD. Shipping and a $0.00 tax amount are displayed before payment. Card details are transmitted directly to our payment service; our servers do not store card numbers or security codes.</p>
         <h2>8. Intellectual Property</h2>
-        <p>All content on this site — text, graphics, logos, images, and software — is owned by {siteConfig.legal.companyName} or licensed to us. You may not reproduce, distribute, or create derivative works without written permission.</p>
+        <p>Brand names, product images, and manufacturer content belong to their respective owners. Vaylen Commerce branding and website content are provided by {siteConfig.legal.companyName}.</p>
         <h2>9. User-Generated Content</h2>
         <p>If you submit reviews, comments, or other content, you grant us a non-exclusive, royalty-free, perpetual license to use, reproduce, and display that content. You represent that you own or have permission to use the content you submit.</p>
         <h2>10. User Accounts</h2>
-        <p>You are responsible for maintaining the confidentiality of your account credentials and for all activity under your account. Notify us immediately of any unauthorized use.</p>
+        <p>Optional accounts are stored only in your browser. They do not create a server account, verify your email, or authorize orders. Clearing site data removes them; password recovery is not available.</p>
         <h2>11. Disclaimer of Warranties</h2>
         <p>Products are provided "as is" without warranties of any kind. We do not guarantee that products will achieve any specific result. Statements about products have not been evaluated by the FDA and are not intended to diagnose, treat, cure, or prevent any disease.</p>
         <h2>12. Limitation of Liability</h2>
@@ -44,7 +44,7 @@ export default function TermsPage() {
         <h2>17. Governing Law and FAA</h2>
         <p>These Terms are governed by the laws of {siteConfig.legal.governingLaw}. The Federal Arbitration Act (FAA) applies to the arbitration provision. Any court of competent jurisdiction may compel arbitration and enforce the arbitration award.</p>
         <h2>18. Subscriptions</h2>
-        <p>Subscribe & Save orders automatically renew at the selected interval until canceled. You may cancel at any time through your account or by contacting support. Cancellations take effect before the next billing cycle.</p>
+        <p>Subscriptions and recurring billing are not currently offered.</p>
         <h2>19. Health Disclaimer</h2>
         <p>Consult your healthcare provider before using any functional beverage or supplement, especially if pregnant, nursing, taking medication, or managing a health condition. Discontinue use and consult a doctor if adverse reactions occur.</p>
         <h2>20. Prop 65 Warning</h2>
@@ -66,7 +66,7 @@ export default function TermsPage() {
         <h2>28. Assignment</h2>
         <p>You may not assign or transfer these Terms or your account without our written consent. We may assign these Terms without restriction.</p>
         <h2>29. Contact</h2>
-        <p>{siteConfig.legal.companyName}<br />{siteConfig.address.street}<br />{siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}<br />{siteConfig.email} | {siteConfig.phone}</p>
+        <p>{siteConfig.legal.companyName}<br />{siteConfig.address.street}<br />{siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}<br />{siteConfig.email}</p>
         <p className="text-sm text-[var(--text-muted)] mt-8">See also: <a href="/privacy" className="link-underline text-[var(--accent)]">Privacy Policy</a> | <a href="/shipping" className="link-underline text-[var(--accent)]">Shipping</a> | <a href="/returns" className="link-underline text-[var(--accent)]">Returns</a> | <a href="/warranty" className="link-underline text-[var(--accent)]">Warranty</a> | <a href="/prop65" className="link-underline text-[var(--accent)]">Prop 65 Warning</a></p>
       </div>
     </div>

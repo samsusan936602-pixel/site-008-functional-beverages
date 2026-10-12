@@ -17,7 +17,7 @@ export function CookieBanner() {
           <div className="glass-panel rounded-[var(--radius-lg)] p-5 shadow-xl border border-[var(--border)] flex items-start gap-4">
             <Cookie className="text-[var(--accent)] flex-shrink-0 mt-0.5" size={22} />
             <div className="flex-1">
-              <p className="text-sm text-[var(--text-secondary)] leading-relaxed">We use necessary cookies to keep your cart and browsing session working. No tracking or analytics cookies are used at this time. See our <a href="/cookie-policy" className="link-underline text-[var(--accent)]">Cookie Policy</a>.</p>
+              <p className="text-sm text-[var(--text-secondary)] leading-relaxed">We use browser storage to save your cart and remember this notice. No advertising or analytics tracking scripts are used. See our <a href="/cookie-policy" className="link-underline text-[var(--accent)]">Cookie Policy</a>.</p>
               <button onClick={dismiss} className="btn-primary mt-3 text-sm py-2 px-5">Got it</button>
             </div>
           </div>

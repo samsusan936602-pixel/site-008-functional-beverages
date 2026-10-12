@@ -1,0 +1,8 @@
+[Unit]
+Description=Process Vaylen payment queue
+[Timer]
+OnBootSec=45s
+OnUnitInactiveSec=60s
+Unit=vaylen-payments.service
+[Install]
+WantedBy=timers.target

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { RevealOnScroll } from "@/components/animations/RevealOnScroll";
 import { categories, siteConfig } from "@/config/site";
@@ -13,49 +13,13 @@ import { formatUSD } from "@/lib/format";
 const CURATED_TITLES: Record<string, string> = {
   "electrolyte-hydration": "Bombshells",
   "adaptogen-lattes": "Nourish Chocolate & Vanilla",
-  "collagen-beauty": "Strawberry Lemonade Collagen Peptides",
+  "wellness-essentials": "Skin Complex - with Holimel Melon & Hyaluronic Acid",
   "mushroom-wellness": "Coffee Starter Kit",
   "energy-performance": "Elevate",
   "gut-health": "Synbiotic+",
 };
 
-function NewsletterForm() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
-  if (subscribed) {
-    return (
-      <div className="flex items-center gap-2 text-sm font-semibold text-[#102A88]">
-        <Check size={18} aria-hidden="true" />
-        You are on the list. Check your inbox for 15% off.
-      </div>
-    );
-  }
-
-  return (
-    <form
-      className="flex w-full max-w-lg flex-col gap-3 sm:flex-row"
-      onSubmit={(event) => {
-        event.preventDefault();
-        if (email) setSubscribed(true);
-      }}
-    >
-      <label className="sr-only" htmlFor="newsletter-email">Email address</label>
-      <input
-        id="newsletter-email"
-        type="email"
-        required
-        value={email}
-        onChange={(event) => setEmail(event.target.value)}
-        placeholder="Email address"
-        className="min-w-0 flex-1 border-2 border-[#102A88] bg-transparent px-5 py-3 text-sm text-[#101114] outline-none placeholder:text-[#102A88]/60 focus:bg-white"
-      />
-      <button type="submit" className="inline-flex items-center justify-center gap-2 bg-[#102A88] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#071C66]">
-        Join the list <ArrowRight size={16} aria-hidden="true" />
-      </button>
-    </form>
-  );
-}
+function NewsletterForm() { return <a href={`mailto:${siteConfig.email}`} className="btn-primary">Contact our team <ArrowRight size={16} /></a>; }
 
 function EditorialProductTile({ product, large = false }: { product: Product; large?: boolean }) {
   const available = product.variants.find((variant) => variant.available);
@@ -77,7 +41,7 @@ function EditorialProductTile({ product, large = false }: { product: Product; la
         </div>
         <div className={`flex items-end justify-between gap-5 ${large ? "sm:flex-col sm:items-end" : ""}`}>
           <span className="text-xl font-bold text-[#102A88]">{formatUSD(product.price)}</span>
-          <span className={`text-xs font-semibold ${available ? "text-[var(--success)]" : "text-[var(--danger)]"}`}>{available ? "In stock" : "Sold out"}</span>
+          <span className={`text-xs font-semibold ${available ? "text-[var(--success)]" : "text-[var(--danger)]"}`}>{available ? "In stock" : "Unavailable"}</span>
         </div>
       </div>
     </Link>
@@ -117,7 +81,7 @@ export default function Home() {
               </div>
             </motion.div>
             <div className="mt-12 grid grid-cols-3 border-t border-white/25 pt-5 text-xs text-white/65 sm:text-sm">
-              <div className="pr-4"><strong className="block text-white">180 products</strong>Six functions</div>
+              <div className="pr-4"><strong className="block text-white">{products.length} products</strong>Six functions</div>
               <div className="border-x border-white/25 px-4"><strong className="block text-white">US only</strong>Domestic shipping</div>
               <div className="pl-4"><strong className="block text-white">Guest ready</strong>No login needed</div>
             </div>
@@ -218,7 +182,7 @@ export default function Home() {
           <RevealOnScroll>
             <div className="flex flex-wrap items-end justify-between gap-6 border-b-2 border-[#102A88] pb-7">
               <h2 className="font-[var(--font-display)] text-5xl font-bold leading-[0.92] tracking-[-0.055em] text-[#101114] sm:text-6xl">The daily edit.</h2>
-              <Link href="/shop" className="inline-flex items-center gap-2 text-sm font-bold text-[#102A88]">View all 180 products <ArrowRight size={16} aria-hidden="true" /></Link>
+              <Link href="/shop" className="inline-flex items-center gap-2 text-sm font-bold text-[#102A88]">View all {products.length} products <ArrowRight size={16} aria-hidden="true" /></Link>
             </div>
           </RevealOnScroll>
 
@@ -240,14 +204,14 @@ export default function Home() {
           <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[.8fr_1.2fr] lg:items-start lg:px-8">
             <RevealOnScroll>
               <h2 className="font-[var(--font-display)] text-5xl font-bold leading-[0.92] tracking-[-0.055em] sm:text-6xl">The label, opened up.</h2>
-              <p className="mt-6 max-w-md text-base leading-7 text-white/70">Variant availability, materials, specifications, and SKU details live on every product page.</p>
+              <p className="mt-6 max-w-md text-base leading-7 text-white/70">Browse product descriptions and options. Check the manufacturer’s current label for ingredients and serving instructions.</p>
               <Link href={`/product/${detailProduct.id}`} className="mt-8 inline-flex items-center gap-2 bg-[var(--accent-bright)] px-5 py-3 text-sm font-bold text-[#102A88]">See a product page <ArrowRight size={16} aria-hidden="true" /></Link>
             </RevealOnScroll>
             <RevealOnScroll delay={0.12}>
               <dl className="border-t-2 border-white/45">
-                <div className="grid gap-3 border-b border-white/25 py-6 sm:grid-cols-[10rem_1fr]"><dt className="text-sm text-white/55">Materials</dt><dd className="font-[var(--font-display)] text-2xl font-bold">{detailProduct.materials.slice(0, 3).join(", ")}</dd></div>
+                <div className="grid gap-3 border-b border-white/25 py-6 sm:grid-cols-[10rem_1fr]"><dt className="text-sm text-white/55">Ingredients</dt><dd className="font-[var(--font-display)] text-2xl font-bold">Refer to the manufacturer’s current label</dd></div>
                 <div className="grid gap-3 border-b border-white/25 py-6 sm:grid-cols-[10rem_1fr]"><dt className="text-sm text-white/55">Variants</dt><dd className="font-[var(--font-display)] text-2xl font-bold">Available options shown before adding to cart</dd></div>
-                <div className="grid gap-3 border-b border-white/25 py-6 sm:grid-cols-[10rem_1fr]"><dt className="text-sm text-white/55">Returns</dt><dd className="font-[var(--font-display)] text-2xl font-bold">{siteConfig.returnsWindowDays}-day window for eligible orders</dd></div>
+                <div className="grid gap-3 border-b border-white/25 py-6 sm:grid-cols-[10rem_1fr]"><dt className="text-sm text-white/55">Returns</dt><dd className="font-[var(--font-display)] text-2xl font-bold">Contact support for purchase-related questions</dd></div>
               </dl>
             </RevealOnScroll>
           </div>
@@ -257,8 +221,8 @@ export default function Home() {
       <section className="border-y-2 border-[#102A88] bg-[var(--accent-bright)] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_auto] lg:items-end lg:px-8">
           <div>
-            <h2 className="max-w-2xl font-[var(--font-display)] text-4xl font-bold leading-none tracking-[-0.045em] text-[#102A88] sm:text-5xl">Useful notes for the daily mix.</h2>
-            <p className="mt-4 max-w-lg text-sm leading-6 text-[#102A88]/75">New arrivals and functional beverage reading, sent with a first-order offer.</p>
+            <h2 className="max-w-2xl font-[var(--font-display)] text-4xl font-bold leading-none tracking-[-0.045em] text-[#102A88] sm:text-5xl">Questions about your daily mix?</h2>
+            <p className="mt-4 max-w-lg text-sm leading-6 text-[#102A88]/75">Contact Vaylen Commerce for product and store questions.</p>
           </div>
           <NewsletterForm />
         </div>
@@ -266,3 +230,4 @@ export default function Home() {
     </>
   );
 }
+

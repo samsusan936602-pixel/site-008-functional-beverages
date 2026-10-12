@@ -1,0 +1,50 @@
+[
+  {
+    "name": "vaylencommerce.com",
+    "type": "A",
+    "status": 0,
+    "answerCount": 2
+  },
+  {
+    "name": "brevo1._domainkey.vaylencommerce.com",
+    "type": "CNAME",
+    "status": 0,
+    "answerCount": 1
+  },
+  {
+    "name": "brevo2._domainkey.vaylencommerce.com",
+    "type": "CNAME",
+    "status": 0,
+    "answerCount": 1
+  },
+  {
+    "name": "www.vaylencommerce.com",
+    "type": "CNAME",
+    "status": 0,
+    "answerCount": 1
+  },
+  {
+    "name": "vaylencommerce.com",
+    "type": "MX",
+    "status": 0,
+    "answerCount": 3
+  },
+  {
+    "name": "cf2024-1._domainkey.vaylencommerce.com",
+    "type": "TXT",
+    "status": 0,
+    "answerCount": 1
+  },
+  {
+    "name": "_dmarc.vaylencommerce.com",
+    "type": "TXT",
+    "status": 0,
+    "answerCount": 1
+  },
+  {
+    "name": "vaylencommerce.com",
+    "type": "TXT",
+    "status": 0,
+    "answerCount": 2
+  }
+]

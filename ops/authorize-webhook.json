@@ -1,0 +1,13 @@
+{
+  "webhookId": "3e4bc8e6-4b12-4694-b854-42f89d2e8204",
+  "status": "inactive",
+  "url": "https://vaylencommerce.com/api/payments/webhook",
+  "eventTypes": [
+    "net.authorize.payment.fraud.declined",
+    "net.authorize.payment.fraud.approved",
+    "net.authorize.payment.authcapture.created",
+    "net.authorize.payment.fraud.held",
+    "net.authorize.payment.void.created",
+    "net.authorize.payment.refund.created"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "removed": [
+    {
+      "id": "10383557230776",
+      "title": "Strawberry Lemonade Collagen Peptides",
+      "variants": [
+        "53411616784568",
+        "53676462080184"
+      ],
+      "slug": "strawberry-lemonade"
+    },
+    {
+      "id": "10259122028728",
+      "title": "Advanced Collagen Peptides + Creatine - Unflavored",
+      "variants": [
+        "52993423999160"
+      ],
+      "slug": "advanced-collagen-creatine-unflavored"
+    },
+    {
+      "id": "10259122159800",
+      "title": "Advanced Collagen Peptides + Creatine - Strawberry Lemon",
+      "variants": [
+        "52993424916664"
+      ],
+      "slug": "advanced-creatine-strawberry-lemon"
+    },
+    {
+      "id": "10259121668280",
+      "title": "Advanced Collagen Peptides + Colostrum + Prebiotic Fiber",
+      "variants": [
+        "52993422590136"
+      ],
+      "slug": "advanced-collagen-colostrum-fiber"
+    },
+    {
+      "id": "10233359532216",
+      "title": "Collagen Sparkling Water",
+      "variants": [
+        "53600203931832",
+        "52886364029112",
+        "53600203964600",
+        "52886364061880",
+        "53600203997368",
+        "52886364094648",
+        "53600204030136"
+      ],
+      "slug": "collagen-sparkling-waters"
+    },
+    {
+      "id": "10184333885624",
+      "title": "Enhanced Collagen Complex",
+      "variants": [
+        "52442887094456"
+      ],
+      "slug": "enhanced-collagen-complex"
+    },
+    {
+      "id": "10070377595064",
+      "title": "Active Complex - with FORTIGEL® & AquaLOX®",
+      "variants": [
+        "51736288788664"
+      ],
+      "slug": "active-complex"
+    },
+    {
+      "id": "10669820614",
+      "title": "Beef Gelatin - Unflavored",
+      "variants": [
+        "43402893126"
+      ],
+      "slug": "beef-gelatin"
+    },
+    {
+      "id": "6784662044856",
+      "title": "Chocolate Collagen Peptides",
+      "variants": [
+        "40108721832120",
+        "40108721864888"
+      ],
+      "slug": "chocolate-collagen-peptides"
+    },
+    {
+      "id": "9950286839992",
+      "title": "Chocolate Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
+      "variants": [
+        "51098061996216"
+      ],
+      "slug": "chocolate-collagen-peptides-advanced"
+    },
+    {
+      "id": "7275207983288",
+      "title": "Collagen Peptides - Unflavored",
+      "variants": [
+        "42163184828600",
+        "53482588111032",
+        "42255898902712",
+        "48665376030904",
+        "51226297729208"
+      ],
+      "slug": "vp-collagen-peptides"
+    },
+    {
+      "id": "10675061574",
+      "title": "Cartilage Collagen - Capsules",
+      "variants": [
+        "21585379262524"
+      ],
+      "slug": "cartilage-collagen"
+    },
+    {
+      "id": "6588016623800",
+      "title": "Collagen Gummies",
+      "variants": [
+        "39454952554680",
+        "48666073202872",
+        "53675139760312"
+      ],
+      "slug": "collagen-gummies"
+    },
+    {
+      "id": "6169020793016",
+      "title": "Collagen Peptides - Capsules",
+      "variants": [
+        "37999244804280"
+      ],
+      "slug": "collagen-peptides-360-capsules"
+    },
+    {
+      "id": "10668353350",
+      "title": "Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
+      "variants": [
+        "31900889153596",
+        "43393712134"
+      ],
+      "slug": "collagen-peptides"
+    },
+    {
+      "id": "9238634594488",
+      "title": "Collagen Peptides Beauty Edition**",
+      "variants": [
+        "48665882853560"
+      ],
+      "slug": "collagen-peptides-beauty-edition"
+    },
+    {
+      "id": "9961191538872",
+      "title": "Vanilla Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
+      "variants": [
+        "51098063175864"
+      ],
+      "slug": "vanilla-collagen-peptides-advanced"
+    },
+    {
+      "id": "9946312048824",
+      "title": "Ice Pop Collagen Peptides - Limited Edition",
+      "variants": [
+        "51031499899064"
+      ],
+      "slug": "ice-pop-collagen-peptides"
+    },
+    {
+      "id": "9884009660600",
+      "title": "Strawberry Lemon Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
+      "variants": [
+        "50706460639416"
+      ],
+      "slug": "strawberry-lemon-collagen-peptides-advanced"
+    },
+    {
+      "id": "9209227804856",
+      "title": "Original Collagen Creamer",
+      "variants": [
+        "48533766701240"
+      ],
+      "slug": "collagen-creamer-original"
+    },
+    {
+      "id": "9209228689592",
+      "title": "Mocha Collagen Creamer",
+      "variants": [
+        "48533767749816"
+      ],
+      "slug": "collagen-creamer-mocha-1"
+    },
+    {
+      "id": "7159832248504",
+      "title": "Lemon Collagen Peptides",
+      "variants": [
+        "41669675417784"
+      ],
+      "slug": "lemon-collagen-peptides"
+    },
+    {
+      "id": "7090670928056",
+      "title": "Skin Hydration & Antioxidant Support - Unflavored",
+      "variants": [
+        "41271211065528"
+      ],
+      "slug": "skin-hydration-antioxidant-support"
+    },
+    {
+      "id": "7090674139320",
+      "title": "Bone & Joint Support - Unflavored",
+      "variants": [
+        "41271228072120"
+      ],
+      "slug": "bone-joint-support"
+    },
+    {
+      "id": "10674596550",
+      "title": "Vanilla Collagen Peptides",
+      "variants": [
+        "43435219398",
+        "48665936593080"
+      ],
+      "slug": "vanilla-collagen-peptides"
+    },
+    {
+      "id": "4672311820348",
+      "title": "Matcha Collagen",
+      "variants": [
+        "32583213023292"
+      ],
+      "slug": "matcha-collagen-2"
+    }
+  ],
+  "prices": [
+    {
+      "id": "7890555568311",
+      "title": "Original Latte Stick Packs - 6 Pack",
+      "oldUSD": 68.7,
+      "newUSD": 79.99
+    },
+    {
+      "id": "7890554912951",
+      "title": "Original Stick Packs - 6 Pack",
+      "oldUSD": 68.7,
+      "newUSD": 74.99
+    },
+    {
+      "id": "8290975514807",
+      "title": "Coffee (30 Serving)",
+      "oldUSD": 50,
+      "newUSD": 74.99
+    },
+    {
+      "id": "8290975482039",
+      "title": "Coffee Starter Kit",
+      "oldUSD": 60,
+      "newUSD": 79.99
+    },
+    {
+      "id": "7153111367863",
+      "title": "Mushroom Boost (90 serving)",
+      "oldUSD": 50,
+      "newUSD": 79.99
+    },
+    {
+      "id": "8605184753820",
+      "title": "Ginger-Lemon Kombucha in Cans (24 pack)",
+      "oldUSD": 69.95,
+      "newUSD": 74.99
+    },
+    {
+      "id": "8605183508636",
+      "title": "Pink Lady Apple® in Cans (24pack)",
+      "oldUSD": 69.95,
+      "newUSD": 77.99
+    },
+    {
+      "id": "8605186424988",
+      "title": "Bubbly Besties Variety Pack in Cans (24 pack)",
+      "oldUSD": 69.95,
+      "newUSD": 79.99
+    }
+  ],
+  "before": 175,
+  "after": 149
+}

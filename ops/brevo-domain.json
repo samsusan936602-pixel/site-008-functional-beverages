@@ -1,0 +1,32 @@
+{
+  "id": "6aa7eb3fbe49e30ca80882a4",
+  "domain_name": "vaylencommerce.com",
+  "domain_provider": "Cloudflare",
+  "message": "Domain added successfully. To authenticate it, add following DNS records",
+  "dns_records": {
+    "dkim1Record": {
+      "type": "CNAME",
+      "value": "b1.vaylencommerce-com.dkim.brevo.com",
+      "host_name": "brevo1._domainkey",
+      "status": false
+    },
+    "dkim2Record": {
+      "type": "CNAME",
+      "value": "b2.vaylencommerce-com.dkim.brevo.com",
+      "host_name": "brevo2._domainkey",
+      "status": false
+    },
+    "brevo_code": {
+      "type": "TXT",
+      "value": "brevo-code:cb8f4d64e577fede6e180fd85d740bf6",
+      "host_name": "@",
+      "status": false
+    },
+    "dmarc_record": {
+      "type": "TXT",
+      "value": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+      "host_name": "_dmarc",
+      "status": false
+    }
+  }
+}

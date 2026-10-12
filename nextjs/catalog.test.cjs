@@ -1,0 +1,3 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');const s=fs.readFileSync('lib/data/products.ts','utf8');const products=JSON.parse(s.slice(s.indexOf('= [')+2,s.lastIndexOf('];')+1));
+test('catalog has no leaked CSS or source store offers',()=>{for(const p of products){assert.doesNotMatch(p.description+' '+p.longDescription,/[{}]|discounted\s+shipping|free\s+shipping|refill ships monthly|as a wholesale partner|for a limited time/i,p.title);assert.doesNotMatch(p.title,/\+\s*free\s+\d/i);assert.doesNotMatch(p.returnsInfo,/7-day/i)}});
+test('sitemap excludes private shopping flow',()=>{assert.doesNotMatch(fs.readFileSync('app/sitemap.ts','utf8'),/"\/(?:cart|checkout)"/)});

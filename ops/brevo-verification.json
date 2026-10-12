@@ -1,0 +1,32 @@
+{
+  "domain": "vaylencommerce.com",
+  "verified": true,
+  "authenticated": true,
+  "dns_records": {
+    "dkim_record": null,
+    "dkim1Record": {
+      "type": "CNAME",
+      "value": "b1.vaylencommerce-com.dkim.brevo.com",
+      "host_name": "brevo1._domainkey",
+      "status": true
+    },
+    "dkim2Record": {
+      "type": "CNAME",
+      "value": "b2.vaylencommerce-com.dkim.brevo.com",
+      "host_name": "brevo2._domainkey",
+      "status": true
+    },
+    "brevo_code": {
+      "type": "TXT",
+      "value": "brevo-code:cb8f4d64e577fede6e180fd85d740bf6",
+      "host_name": "@",
+      "status": true
+    },
+    "dmarc_record": {
+      "type": "TXT",
+      "value": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+      "host_name": "_dmarc",
+      "status": true
+    }
+  }
+}

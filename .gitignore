@@ -20,3 +20,14 @@ Thumbs.db
 
 # Test and coverage output
 nextjs/coverage/
+
+# Deployment artifacts and provider snapshots
+ops/*.json
+ops/*.tar.gz
+ops/build/
+ops/*.tar
+
+# Local deployment access information retained after workspace cleanup
+_local-deployment/
+*.pem
+*.key

@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { CartDrawer } from "@/components/cart/CartDrawer";
+import { CartCatalogSync } from "@/components/cart/CartCatalogSync";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { ToastProvider } from "@/components/ui/Toast";
 
@@ -11,9 +12,10 @@ const displayFont = Bricolage_Grotesque({ variable: "--font-display", subsets: [
 const bodyFont = Hanken_Grotesk({ variable: "--font-body", subsets: ["latin"], weight: ["300", "400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: "Tonic — Functional Beverages & Drink Mixes",
-  description: "Functional beverages engineered for hydration, focus, recovery, and gut health. Electrolyte mixes, adaptogen lattes, collagen drinks, and mushroom coffee.",
-  openGraph: { title: "Tonic — Functional Beverages & Drink Mixes", description: "Functional beverages engineered for hydration, focus, recovery, and gut health.", type: "website", locale: "en_US" },
+  metadataBase: new URL("https://vaylencommerce.com"),
+  title: "Vaylen Commerce — Functional Beverages & Drink Mixes",
+  description: "Functional beverages engineered for hydration, focus, recovery, and gut health. Electrolyte mixes, adaptogen lattes, wellness supplements, and mushroom coffee.",
+  openGraph: { title: "Vaylen Commerce — Functional Beverages & Drink Mixes", description: "Functional beverages engineered for hydration, focus, recovery, and gut health.", type: "website", locale: "en_US" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -25,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main className="flex-1">{children}</main>
           <Footer />
           <CartDrawer />
+          <CartCatalogSync />
           <CookieBanner />
           <div className="noise-overlay" />
         </ToastProvider>

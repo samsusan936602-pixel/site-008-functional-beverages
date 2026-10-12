@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 
-import { Minus, Plus, ShoppingBag, Truck, RotateCcw, ShieldCheck } from "lucide-react";
+import { Minus, Plus, ShoppingBag, Truck, RotateCcw } from "lucide-react";
 import { Product } from "@/lib/api/types";
 import { useCartStore } from "@/lib/store/cart";
 import { useToast } from "@/components/ui/Toast";
@@ -65,9 +65,9 @@ export default function ProductDetailClient({ product }: { product: Product }) {
         <div>
           <p className="text-sm text-[var(--accent)] font-medium uppercase tracking-wider mb-2">{product.category}</p>
           <h1 className="font-[var(--font-display)] text-3xl font-bold text-[var(--navy)] mb-3">{product.title}</h1>
-          {product.sku && <p className="text-xs text-[var(--text-muted)] uppercase mb-4">SKU: {product.sku}</p>}
-          <p className="text-2xl font-bold text-[var(--navy)] mb-6">{formatUSD(product.price)}</p>
-          <p className="text-[var(--text-secondary)] leading-relaxed mb-8">{product.longDescription}</p>
+          {product.sku && <p className="text-xs text-[var(--text-muted)] uppercase mb-4">Catalog reference: {product.sku}</p>}
+          <p className="text-2xl font-bold text-[var(--navy)] mb-6">{formatUSD(selectedVariant?.price ?? product.price)}</p>
+          <p className="text-sm text-[var(--text-muted)] mb-4">Catalog information may change. Check the manufacturer’s current label for ingredients, allergens, and serving instructions.</p><p className="text-[var(--text-secondary)] leading-relaxed mb-8">{product.longDescription}</p>
 
           {product.variants.length > 1 && (
             <div className="mb-6">
@@ -118,8 +118,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
 
           <div className="border-t border-[var(--border)] pt-6 space-y-3">
             <div className="flex items-center gap-3 text-sm text-[var(--text-secondary)]"><Truck size={16} className="text-[var(--accent)]" /> {product.shippingInfo}</div>
-            <div className="flex items-center gap-3 text-sm text-[var(--text-secondary)]"><RotateCcw size={16} className="text-[var(--accent)]" /> {siteConfig.returnsWindowDays}-day return window. See our Returns Policy.</div>
-            <div className="flex items-center gap-3 text-sm text-[var(--text-secondary)]"><ShieldCheck size={16} className="text-[var(--accent)]" /> Third-party tested for purity</div>
+            <div className="flex items-center gap-3 text-sm text-[var(--text-secondary)]"><RotateCcw size={16} className="text-[var(--accent)]" /> See our Returns Policy for purchase-related questions.</div>
           </div>
         </div>
       </div>

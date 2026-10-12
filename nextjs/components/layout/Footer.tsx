@@ -1,33 +1,19 @@
 "use client";
+import { PaymentMarks } from "@/components/PaymentMarks";
 import Link from "next/link";
-import { useState } from "react";
-import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { siteConfig, categories } from "@/config/site";
-import { SiVisa, SiMastercard, SiAmericanexpress, SiPaypal, SiApplepay } from "react-icons/si";
-
-const paymentMethods = [
-  { label: "Visa", Icon: SiVisa, color: "#1A1F71", size: 28 },
-  { label: "Mastercard", Icon: SiMastercard, color: "#EB001B", size: 27 },
-  { label: "American Express", Icon: SiAmericanexpress, color: "#2E77BC", size: 23 },
-  { label: "PayPal", Icon: SiPaypal, color: "#003087", size: 23 },
-  { label: "Apple Pay", Icon: SiApplepay, color: "#000000", size: 29 },
-] as const;
-
 export function Footer() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
   return (
     <footer className="bg-[var(--navy)] text-[#F8F6F2]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 mb-12">
           <div className="lg:col-span-2">
-            <h3 className="font-[var(--font-display)] text-2xl font-bold mb-3">Tonic</h3>
+            <h3 className="font-[var(--font-display)] text-xl sm:text-2xl font-bold mb-3">Vaylen Commerce</h3>
             <p className="text-sm text-white/60 mb-6 max-w-xs">{siteConfig.description}</p>
-            <div className="space-y-2 text-sm text-white/60">
-              <div className="flex items-center gap-2"><MapPin size={14} /> {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}</div>
-              <div className="flex items-center gap-2"><Phone size={14} /> {siteConfig.phone}</div>
-              <div className="flex items-center gap-2"><Mail size={14} /> {siteConfig.email}</div>
+            <div className="space-y-2 text-sm text-white/60 break-words"><a href="tel:+17086346041" className="block underline">{siteConfig.phone}</a>
+              <div className="flex items-start gap-2"><MapPin size={14} className="shrink-0 mt-1" /> {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}</div>
+              <div className="flex items-center gap-2"><Mail size={14} className="shrink-0 mt-1" /> <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></div>
             </div>
           </div>
           <div>
@@ -63,35 +49,15 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider mb-4">Newsletter</h4>
-            <p className="text-sm text-white/60 mb-4">Subscribe for 15% off your first order and functional beverage insights.</p>
-            {subscribed ? (
-              <p className="text-sm text-[var(--accent-soft)]">Thanks for subscribing!</p>
-            ) : (
-              <form onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }} className="flex flex-col gap-2 sm:flex-row">
-                <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" className="w-full min-w-0 flex-1 bg-white/10 border border-white/15 rounded-[var(--radius-sm)] px-3 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[var(--accent-soft)]" />
-                <button type="submit" className="inline-flex w-full shrink-0 items-center justify-center gap-2 bg-[var(--accent)] text-white rounded-[var(--radius-sm)] px-3 py-2 text-sm font-semibold hover:bg-[var(--accent-hover)] transition-colors sm:w-auto" aria-label="Subscribe">Subscribe <ArrowRight size={16} /></button>
-              </form>
-            )}
+            <h4 className="text-sm font-semibold uppercase tracking-wider mb-4">Need help?</h4><p className="text-sm text-white/60 mb-4">Contact our team with product or store questions.</p><a href={`mailto:${siteConfig.email}`} className="text-sm underline">Email support</a>
           </div>
         </div>
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-5">
           <p className="text-xs text-white/40">&copy; {new Date().getFullYear()} {siteConfig.legal.companyName}. All rights reserved.</p>
-          <div className="flex max-w-full flex-col items-center gap-2 md:items-end">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-white/45">Payment options</p>
-            <ul className="flex max-w-full flex-wrap justify-center gap-2 md:justify-end" aria-label="Payment options">
-              {paymentMethods.map(({ label, Icon, color, size }) => (
-                <li key={label}>
-                  <span className="flex h-8 w-12 items-center justify-center rounded-md border border-[#102A88]/15 bg-white shadow-sm sm:h-[34px] sm:w-[52px]" title={label}>
-                    <Icon size={size} color={color} aria-hidden="true" />
-                    <span className="sr-only">{label}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <div><p className="text-xs text-white/60 mb-2">Card payments</p><PaymentMarks/></div>
         </div>
       </div>
     </footer>
   );
 }
+

@@ -39,7 +39,7 @@ export function ProductCard({ product }: { product: Product }) {
           {product.images[1] && <img src={product.images[1]} alt={product.title} className="absolute inset-0 h-full w-full object-contain p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100" loading="lazy" />}
           {isOutOfStock && <div className="absolute inset-0 bg-black/50 flex items-center justify-center"><span className="text-white text-sm font-medium bg-[var(--danger)] px-3 py-1 rounded-full">Sold Out</span></div>}
           {!isOutOfStock && (
-            <button onClick={handleQuickAdd} className="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-[var(--navy)] text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 hover:bg-[var(--accent)] shadow-lg" aria-label={`Quick add ${product.title}`}>
+            <button onClick={handleQuickAdd} className="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-[var(--navy)] text-white flex items-center justify-center opacity-100 sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100 transition-all duration-300 hover:bg-[var(--accent)] shadow-lg" aria-label={`Quick add ${product.title}`}>
               <Plus size={18} />
             </button>
           )}
@@ -57,7 +57,7 @@ export function ProductCard({ product }: { product: Product }) {
           <div className="mt-auto flex items-end justify-between border-t border-[var(--border)] pt-3">
             <span className="text-xl font-bold tracking-tight text-[var(--navy)]">{formatUSD(product.price)}</span>
             <span className={`text-xs font-semibold ${isOutOfStock ? "text-[var(--danger)]" : "text-[var(--success)]"}`}>
-              {isOutOfStock ? "Sold out" : "In stock"}
+              {isOutOfStock ? "Unavailable" : "In stock"}
             </span>
           </div>
         </div>
@@ -65,3 +65,4 @@ export function ProductCard({ product }: { product: Product }) {
     </motion.div>
   );
 }
+

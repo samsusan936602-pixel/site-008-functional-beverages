@@ -5,7 +5,7 @@ export const products: Product[] = [
     "id": "10096278077730",
     "title": "Bombshells",
     "slug": "bombshells-variety-pack",
-    "sku": "TON-ELC-0001",
+    "sku": "VAY-ELC-0001",
     "description": "This summer’s all about three things: bathing suits, bombshells, and the flavors of love! Drink in every moment with this variety pack made for the hottest season.",
     "longDescription": "This summer’s all about three things: bathing suits, bombshells, and the flavors of love! Drink in every moment with this variety pack made for the hottest season.",
     "price": 2999,
@@ -27,29 +27,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10115370123554",
     "title": "Lemonade",
     "slug": "lemonade",
-    "sku": "TON-GUT-0001",
+    "sku": "VAY-GUT-0001",
     "description": "Pucker up, because this crisp and refreshing Lemonade flavor is coming in hottt. Bolder than a date night outfit with 5g sugar, ingredients you can love and prebiotics, it’s a side of citrus you’ve ne",
     "longDescription": "Pucker up, because this crisp and refreshing Lemonade flavor is coming in hottt. Bolder than a date night outfit with 5g sugar, ingredients you can love and prebiotics, it’s a side of citrus you’ve never sipped before. Kissy face!",
     "price": 2499,
@@ -71,28 +59,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10096280240418",
     "title": "Punch Pop",
     "slug": "punch-pop",
-    "sku": "TON-ELC-0002",
+    "sku": "VAY-ELC-0002",
     "description": "Is it hot out here… Or is it just you? Quench thirsty behavior and avoid the ick with a refreshing fruit punch that’s more exciting than the villa’s new bombshell.",
     "longDescription": "Is it hot out here… Or is it just you? Quench thirsty behavior and avoid the ick with a refreshing fruit punch that’s more exciting than the villa’s new bombshell.",
     "price": 2988,
@@ -114,29 +91,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9993423913250",
     "title": "Major Mix",
     "slug": "major-mix",
-    "sku": "TON-ELC-0003",
+    "sku": "VAY-ELC-0003",
     "description": "This variety pack is officially legends only. With a mix of some of our most major flavors, get ready to bow in the presence of greatness.",
     "longDescription": "This variety pack is officially legends only. With a mix of some of our most major flavors, get ready to bow in the presence of greatness.",
     "price": 2999,
@@ -158,29 +123,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9977156993314",
     "title": "Shirley Temple",
     "slug": "shirley-temple",
-    "sku": "TON-ELC-0004",
+    "sku": "VAY-ELC-0004",
     "description": "You’ve always had good taste, which is why your fave childhood drink was a Shirley Temple. Now you’ve had a glow up… and so has this iconic flavor.",
     "longDescription": "You’ve always had good taste, which is why your fave childhood drink was a Shirley Temple. Now you’ve had a glow up… and so has this iconic flavor.",
     "price": 1995,
@@ -202,29 +155,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9600224952610",
     "title": "Cream Soda",
     "slug": "cream-soda",
-    "sku": "TON-ELC-0005",
+    "sku": "VAY-ELC-0005",
     "description": "Need us to pinch you? ‘Cause you’re definitely not dreaming… This Cream Soda has the velvety, lush vanilla taste you crave, but without the usual soda shop sugar.",
     "longDescription": "Need us to pinch you? ‘Cause you’re definitely not dreaming… This Cream Soda has the velvety, lush vanilla taste you crave, but without the usual soda shop sugar.",
     "price": 2988,
@@ -246,29 +187,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9748806304034",
     "title": "Root Beer",
     "slug": "rootbeer",
-    "sku": "TON-ELC-0006",
+    "sku": "VAY-ELC-0006",
     "description": "Here’s the scoop: you’re defff gonna want to pick up some vanilla ice cream to go with this iconic flavor. Float, anyone?",
     "longDescription": "Here’s the scoop: you’re defff gonna want to pick up some vanilla ice cream to go with this iconic flavor. Float, anyone?",
     "price": 1995,
@@ -290,29 +219,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9669406392610",
     "title": "Soda Staples",
     "slug": "soda-staples",
-    "sku": "TON-ELC-0007",
+    "sku": "VAY-ELC-0007",
     "description": "Soda lovers, this one’s for you! With some of our most iconic flavors in one pack, your cravings simply don’t stand a chance.",
     "longDescription": "Soda lovers, this one’s for you! With some of our most iconic flavors in one pack, your cravings simply don’t stand a chance.",
     "price": 2898,
@@ -334,29 +251,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9669387944226",
     "title": "Alpine Blast",
     "slug": "alpine-blast",
-    "sku": "TON-ELC-0008",
+    "sku": "VAY-ELC-0008",
     "description": "They say lightning doesn’t strike twice, but maybe that’s just ’cause they haven’t tasted this energizing burst of citrus flavor yet.",
     "longDescription": "They say lightning doesn’t strike twice, but maybe that’s just ’cause they haven’t tasted this energizing burst of citrus flavor yet.",
     "price": 2988,
@@ -378,29 +283,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9373672145186",
     "title": "Cherry Cola",
     "slug": "cherry-cola",
-    "sku": "TON-ELC-0009",
+    "sku": "VAY-ELC-0009",
     "description": "When two faves maximize their joint slay, everybody wins. Lush, tart cherry collabs with crisp, refreshing cola for this juicy twist on a classic.",
     "longDescription": "When two faves maximize their joint slay, everybody wins. Lush, tart cherry collabs with crisp, refreshing cola for this juicy twist on a classic.",
     "price": 2988,
@@ -422,29 +315,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9362901467426",
     "title": "Wild Berry",
     "slug": "wild-berry-12oz",
-    "sku": "TON-ELC-0010",
+    "sku": "VAY-ELC-0010",
     "description": "Have you heard? These berries are drama. Raspberry’s into blueberry, blueberry’s into strawberry, and we’re into all three of them together. Oop!",
     "longDescription": "Have you heard? These berries are drama. Raspberry’s into blueberry, blueberry’s into strawberry, and we’re into all three of them together. Oop!",
     "price": 3599,
@@ -467,29 +348,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9362919293218",
     "title": "Crowd Pleasers",
     "slug": "crowd-pleasers",
-    "sku": "TON-ELC-0011",
+    "sku": "VAY-ELC-0011",
     "description": "The crowd has voted, and this combo of flavors has been proven to be pleasing. With a little something for everyone, there’s no way to go wrong.",
     "longDescription": "The crowd has voted, and this combo of flavors has been proven to be pleasing. With a little something for everyone, there’s no way to go wrong.",
     "price": 2999,
@@ -512,29 +381,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9089545011490",
     "title": "Orange Cream",
     "slug": "orange-cream",
-    "sku": "TON-ELC-0012",
+    "sku": "VAY-ELC-0012",
     "description": "You hear that? It’s the sound of your tastebuds' dreams coming true. Smooth vanilla joins zesty orange for a flavor that’s simultaneously nostalgic and totally refreshing.",
     "longDescription": "You hear that? It’s the sound of your tastebuds' dreams coming true. Smooth vanilla joins zesty orange for a flavor that’s simultaneously nostalgic and totally refreshing.",
     "price": 2397,
@@ -557,29 +414,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9224126988578",
     "title": "Trend Setters",
     "slug": "trend-setters",
-    "sku": "TON-ELC-0013",
+    "sku": "VAY-ELC-0013",
     "description": "The It flavors of the moment? Yeah, we got ‘em. Grab this pack to get the tastes you’ve seen trending and never miss a beat. ;)",
     "longDescription": "The It flavors of the moment? Yeah, we got ‘em. Grab this pack to get the tastes you’ve seen trending and never miss a beat. ;)",
     "price": 2999,
@@ -602,29 +447,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8992560873762",
     "title": "Lemon Lime",
     "slug": "lemon-lime",
-    "sku": "TON-ELC-0014",
+    "sku": "VAY-ELC-0014",
     "description": "True love never dies. And the romance between lemon and lime? It’s forever &lt;3.",
     "longDescription": "True love never dies. And the romance between lemon and lime? It’s forever &lt;3.",
     "price": 2454,
@@ -646,29 +479,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8456817475874",
     "title": "Short List",
     "slug": "short-list",
-    "sku": "TON-ELC-0015",
+    "sku": "VAY-ELC-0015",
     "description": "We’ll keep this short: These are all the flavors you need to get your fruity fix. They’re our top-selling fruit flavors for a reason!",
     "longDescription": "We’ll keep this short: These are all the flavors you need to get your fruity fix. They’re our top-selling fruit flavors for a reason!",
     "price": 2999,
@@ -691,29 +512,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8456808497442",
     "title": "Fun Favorites",
     "slug": "functional-favorites",
-    "sku": "TON-ELC-0016",
+    "sku": "VAY-ELC-0016",
     "description": "Can’t decide on a flavor? We get it. This variety pack of refreshing and fruity faves means you never have to choose.",
     "longDescription": "Can’t decide on a flavor? We get it. This variety pack of refreshing and fruity faves means you never have to choose.",
     "price": 2898,
@@ -736,29 +545,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8456816525602",
     "title": "Classics",
     "slug": "classics",
-    "sku": "TON-ELC-0017",
+    "sku": "VAY-ELC-0017",
     "description": "When you’re craving that classic soda taste, look no further than this variety pack. All the iconic flavor, no bad vibes.",
     "longDescription": "When you’re craving that classic soda taste, look no further than this variety pack. All the iconic flavor, no bad vibes.",
     "price": 2999,
@@ -780,29 +577,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684823842",
     "title": "Raspberry Rose",
     "slug": "raspberry-rose",
-    "sku": "TON-ELC-0018",
+    "sku": "VAY-ELC-0018",
     "description": "Put your camera in 0.5x, because this super refreshing, oh-so-juicy, and lightly floral flavor belongs in your next photo dump. Slay!",
     "longDescription": "Put your camera in 0.5x, because this super refreshing, oh-so-juicy, and lightly floral flavor belongs in your next photo dump. Slay!",
     "price": 2397,
@@ -824,29 +609,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684660002",
     "title": "Strawberry Lemon",
     "slug": "strawberry-lemon",
-    "sku": "TON-ADP-0001",
+    "sku": "VAY-ADP-0001",
     "description": "Wanna get juicy? Sip on this super refreshing n’ tasty blend of ripe strawberry and crisp lemon that’s so bold, it just asked for your number.",
     "longDescription": "Wanna get juicy? Sip on this super refreshing n’ tasty blend of ripe strawberry and crisp lemon that’s so bold, it just asked for your number.",
     "price": 2454,
@@ -868,28 +641,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684496162",
     "title": "Cherry Limeade",
     "slug": "cherry-limeade",
-    "sku": "TON-ELC-0019",
+    "sku": "VAY-ELC-0019",
     "description": "Sweet, but with an edge. Are we describing you or the soda in your hand? That’s one secret we’ll never tell, xoxo.",
     "longDescription": "Sweet, but with an edge. Are we describing you or the soda in your hand? That’s one secret we’ll never tell, xoxo.",
     "price": 2397,
@@ -912,37 +674,25 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684365090",
     "title": "Orange",
     "slug": "orange",
-    "sku": "TON-COL-0001",
+    "sku": "VAY-COL-0001",
     "description": "Knock, knock. Orange you glad we didn’t say tons of sugar? Okay, yeah, we didn’t land that joke, but we absolutely nailed classic orange soda.",
     "longDescription": "Knock, knock. Orange you glad we didn’t say tons of sugar? Okay, yeah, we didn’t land that joke, but we absolutely nailed classic orange soda.",
     "price": 2397,
     "images": [
       "https://cdn.shopify.com/s/files/1/2239/9731/files/OrangeFront_Condensation.png?v=1740695336"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Electrolyte & Hydration",
+    "categorySlug": "electrolyte-hydration",
     "tags": [
       "amzn"
     ],
@@ -956,28 +706,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684234018",
     "title": "Ginger Lime",
     "slug": "ginger-lime",
-    "sku": "TON-ELC-0020",
+    "sku": "VAY-ELC-0020",
     "description": "What’s someone like you doing in a place like this? If you’re lookin’ for a soda that’ll treat you real good, well, allow us to introduce ourselves. ;)",
     "longDescription": "What’s someone like you doing in a place like this? If you’re lookin’ for a soda that’ll treat you real good, well, allow us to introduce ourselves. ;)",
     "price": 2988,
@@ -999,29 +738,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446684004642",
     "title": "Watermelon",
     "slug": "watermelon",
-    "sku": "TON-ELC-0021",
+    "sku": "VAY-ELC-0021",
     "description": "Ready to have your rind blown? This soda’s almosttt as juicy as you are. And yeah, we’re flirting with you… Is it working?",
     "longDescription": "Ready to have your rind blown? This soda’s almosttt as juicy as you are. And yeah, we’re flirting with you… Is it working?",
     "price": 2988,
@@ -1043,29 +770,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446683808034",
     "title": "Grape",
     "slug": "grape",
-    "sku": "TON-ELC-0022",
+    "sku": "VAY-ELC-0022",
     "description": "Remember your fave soda from childhood? We just gave it a majorrrr upgrade. Juicy, bold, and beyond refreshing, it’s grape soda…all grown up.",
     "longDescription": "Remember your fave soda from childhood? We just gave it a majorrrr upgrade. Juicy, bold, and beyond refreshing, it’s grape soda…all grown up.",
     "price": 2397,
@@ -1087,29 +802,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446683578658",
     "title": "Doc Pop",
     "slug": "doc-pop",
-    "sku": "TON-ELC-0023",
+    "sku": "VAY-ELC-0023",
     "description": "Baby, you’re a classic. And so is the soda in your hand. It’s got that iconic flavor the doctor's famous for, but without all the extra sugar.",
     "longDescription": "Baby, you’re a classic. And so is the soda in your hand. It’s got that iconic flavor the doctor's famous for, but without all the extra sugar.",
     "price": 2397,
@@ -1131,29 +834,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8446683152674",
     "title": "Classic Cola",
     "slug": "classic-cola",
-    "sku": "TON-ELC-0024",
+    "sku": "VAY-ELC-0024",
     "description": "You’re already a legend in your own mind, so why not sip something that matches your vibe? Have it all… (and then have some more).",
     "longDescription": "You’re already a legend in your own mind, so why not sip something that matches your vibe? Have it all… (and then have some more).",
     "price": 2949,
@@ -1175,31 +866,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9694486167849",
     "title": "OG Micro",
     "slug": "og-micro",
-    "sku": "TON-MSH-0001",
-    "description": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\n\nSubtle enough fo",
-    "longDescription": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\n\nSubtle enough for mom to try, or stackable for your ideal experience",
+    "sku": "VAY-MSH-0001",
+    "description": "Euphoria, clarity & relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\n\nSubtle enough for mo",
+    "longDescription": "Euphoria, clarity & relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\n\nSubtle enough for mom to try, or stackable for your ideal experience",
     "price": 2000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Micro_Front.png?v=1767138594",
@@ -1275,30 +954,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10112303923497",
     "title": "OG Trio Cherry",
     "slug": "og-trio-cherry",
-    "sku": "TON-ELC-0025",
-    "description": "3-Way split of OG Micro, OG, and OGX Black Cherry Lemonade 10MG \nEuphoria, clarity &amp; relaxation with no hangovers or regrets\nSparkling with notes of Italian lemon and elderflower",
-    "longDescription": "3-Way split of OG Micro, OG, and OGX Black Cherry Lemonade 10MG \nEuphoria, clarity &amp; relaxation with no hangovers or regrets\nSparkling with notes of Italian lemon and elderflower",
+    "sku": "VAY-ELC-0025",
+    "description": "3-Way split of OG Micro, OG, and OGX Black Cherry Lemonade 10MG \nEuphoria, clarity & relaxation with no hangovers or regrets\nSparkling with notes of Italian lemon and elderflower",
+    "longDescription": "3-Way split of OG Micro, OG, and OGX Black Cherry Lemonade 10MG \nEuphoria, clarity & relaxation with no hangovers or regrets\nSparkling with notes of Italian lemon and elderflower",
     "price": 14400,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OG_Trio_1.jpg?v=1782936978",
@@ -1348,29 +1016,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10104200593705",
     "title": "OG X Black Cherry Lemonade",
     "slug": "black-cherry-lemonade-10mg",
-    "sku": "TON-ELC-0026",
+    "sku": "VAY-ELC-0026",
     "description": "THE PERFECT ALCOHOL ALTERNATIVE",
     "longDescription": "THE PERFECT ALCOHOL ALTERNATIVE",
     "price": 2800,
@@ -1448,31 +1104,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9692428140841",
     "title": "Amplify",
     "slug": "amplify",
-    "sku": "TON-MSH-0002",
-    "description": "Made for moments of feeling awake, activated &amp; tuned in\n5 mg micronized THC, 5 mg CBD\n\nCordyceps, Maca &amp; Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
-    "longDescription": "Made for moments of feeling awake, activated &amp; tuned in\n5 mg micronized THC, 5 mg CBD\n\nCordyceps, Maca &amp; Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
+    "sku": "VAY-MSH-0002",
+    "description": "Made for moments of feeling awake, activated & tuned in\n5 mg micronized THC, 5 mg CBD\n\nCordyceps, Maca & Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
+    "longDescription": "Made for moments of feeling awake, activated & tuned in\n5 mg micronized THC, 5 mg CBD\n\nCordyceps, Maca & Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
     "price": 2400,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_1_3.jpg?v=1757614735",
@@ -1530,30 +1174,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9692000911657",
     "title": "Amplify | Watermelon & Lime | 5mg THC, 5mg CBD | Wholesale | 24-Pack",
     "slug": "amplify-wholesale",
-    "sku": "TON-NRG-0001",
-    "description": "Made for moments of feeling awake, activated &amp; tuned in\n5 mg micronized THC, 5 mg CBD\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca &amp; Ginseng for sustained energy\nJuicy watermelon w",
-    "longDescription": "Made for moments of feeling awake, activated &amp; tuned in\n5 mg micronized THC, 5 mg CBD\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca &amp; Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
+    "sku": "VAY-NRG-0001",
+    "description": "Made for moments of feeling awake, activated & tuned in\n5 mg micronized THC, 5 mg CBD\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca & Ginseng for sustained energy\nJuicy watermelon with zest",
+    "longDescription": "Made for moments of feeling awake, activated & tuned in\n5 mg micronized THC, 5 mg CBD\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca & Ginseng for sustained energy\nJuicy watermelon with zesty lime finish",
     "price": 9200,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/5DC982A2-699A-4A03-AC98-1C1476CED561.jpg?v=1749512734",
@@ -1572,30 +1205,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9629886873897",
     "title": "QUAD",
     "slug": "quad",
-    "sku": "TON-ELC-0027",
-    "description": "4 Way split of our Spirit, Single, Double &amp; Flow\n\nEuphoria, clarity, and relaxation with no hangovers or regrets\n\n\nCrafted with Italian lemon and elderflower\n\n\n\n1 Spirit + 18 cans TRIO, 1 Spirit +",
-    "longDescription": "4 Way split of our Spirit, Single, Double &amp; Flow\n\nEuphoria, clarity, and relaxation with no hangovers or regrets\n\n\nCrafted with Italian lemon and elderflower\n\n\n\n1 Spirit + 18 cans TRIO, 1 Spirit + 36 cans TRIO, 2 Spirit + 72 cans TRIO, 2 Spirit + 144 cans TRIO",
+    "sku": "VAY-ELC-0027",
+    "description": "4 Way split of our Spirit, Single, Double & Flow\n\nEuphoria, clarity, and relaxation with no hangovers or regrets\n\nCrafted with Italian lemon and elderflower\n\n1 Spirit + 18 cans TRIO, 1 Spirit + 36 can",
+    "longDescription": "4 Way split of our Spirit, Single, Double & Flow\n\nEuphoria, clarity, and relaxation with no hangovers or regrets\n\nCrafted with Italian lemon and elderflower\n\n1 Spirit + 18 cans TRIO, 1 Spirit + 36 cans TRIO, 2 Spirit + 72 cans TRIO, 2 Spirit + 144 cans TRIO",
     "price": 15200,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Quad_Bundle.jpg?v=1743483278",
@@ -1614,7 +1236,7 @@ export const products: Product[] = [
         "id": "52265421996329",
         "title": "1 + 24",
         "price": 15200,
-        "available": false
+        "available": true
       },
       {
         "id": "49891723837737",
@@ -1629,29 +1251,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9842237702441",
     "title": "Feel-Good Tonics",
     "slug": "buy-8-pack-flow-get-4-pack-elevate-free",
-    "sku": "TON-ELC-0028",
+    "sku": "VAY-ELC-0028",
     "description": "Feel-Good Tonics — functional beverage.",
     "longDescription": "Feel-Good Tonics — functional beverage.",
     "price": 4000,
@@ -1673,83 +1283,22 @@ export const products: Product[] = [
     "variants": [
       {
         "id": "51351377772841",
-        "title": "8 Pack + FREE 4-Pack of Elevate",
+        "title": "8 Pack",
         "price": 4000,
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9853564387625",
-    "title": "Spirit + Free 4-Pack OG Micro",
-    "slug": "spirit-free-4-pack-ogm",
-    "sku": "TON-ADP-0002",
-    "description": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-",
-    "longDescription": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \nTransform any moment into an occasion. Each 50ml shot delivers 5mg THC, 10mg CBD &amp; Lion's Mane in a vibrant lemon, elderflower &amp; agave blend. Perfect for mocktail experimentation, sipping neat, or enjoying over ice. Spirit includes up to 30 servings depending on dosage.\n\nWhat's Included:\n\n✓ 1x Bottle of Spirit ($69 Value)\n\n\n✓ Free  4-Pack of OG ($24 Value)\n\n\n✓ Discounted  Shipping ($10 Value)\n\n\n✓Refill ships monthly for $55.20 + shipping",
-    "price": 6900,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/SPOG.jpg?v=1747927520",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_2_7068b59d-2922-48a0-b801-e9324d0cc983.jpg?v=1751387917",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/ProductPairing_OG_Spirit.jpg?v=1770148366",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_619f6a75-52a0-45a2-8377-007afdf925c8.jpg?v=1747927520",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/JSC5830_3f061139-020c-4327-8115-9306dca0d6af.jpg?v=1751470193"
-    ],
-    "category": "Adaptogen Lattes",
-    "categorySlug": "adaptogen-lattes",
-    "tags": [
-      "restricted-state-spirit",
-      "Verify_Age",
-      "Welcome"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "51409785225513",
-        "title": "1x Spirit + 4-Pack",
-        "price": 6900,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9824488554793",
     "title": "Checkout+",
     "slug": "onward-package-protection",
-    "sku": "TON-ELC-0029",
+    "sku": "VAY-ELC-0029",
     "description": "Insure your purchase against loss, damage, and theft.",
     "longDescription": "Insure your purchase against loss, damage, and theft.",
     "price": 98,
@@ -2228,87 +1777,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9798062997801",
-    "title": "OG 8-Pack + Free 4-Pack OG Micro",
-    "slug": "og-8-pack-free-4-pack-og-micro",
-    "sku": "TON-ELC-0030",
-    "description": "OG 8-Pack + Free 4-Pack OG Micro — functional beverage.",
-    "longDescription": "OG 8-Pack + Free 4-Pack OG Micro — functional beverage.",
-    "price": 4800,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OG_OGM.jpg?v=1756920666",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OGX_OGM.jpg?v=1756920666",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_a659c931-facf-4f8e-875a-80eba868a9f1.jpg?v=1761240140",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/image_deb46e0d-b5fa-4905-8a50-4ef90e9d6cfb.png?v=1761240002",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Extra_Strength_4.jpg?v=1751387882"
-    ],
-    "category": "Electrolyte Hydration",
-    "categorySlug": "electrolyte-hydration",
-    "tags": [
-      "restricted-state-5mg",
-      "Verify_Age",
-      "Welcome"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "50847529795881",
-        "title": "Standard",
-        "price": 4800,
-        "available": true
-      },
-      {
-        "id": "50847529828649",
-        "title": "Extra",
-        "price": 5600,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Sodium Chloride",
-      "Potassium Citrate",
-      "Magnesium Malate",
-      "Stevia Leaf Extract",
-      "Citric Acid"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Sodium": "1000mg",
-      "Potassium": "200mg",
-      "Magnesium": "60mg",
-      "Caffeine": "0mg"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9698751021353",
     "title": "Shots | 1.69oz (50mL) | Wholesale | 48-Pack",
     "slug": "shots-48-pack-wholesale",
-    "sku": "TON-MSH-0003",
-    "description": "48-pack of BRĒZ Shots\nEuphoria, clarity &amp; relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with",
-    "longDescription": "48-pack of BRĒZ Shots\nEuphoria, clarity &amp; relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy straight, over ice, or mix with your favorite mocktail",
+    "sku": "VAY-MSH-0003",
+    "description": "48-pack of BRĒZ Shots\nEuphoria, clarity & relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a s",
+    "longDescription": "48-pack of BRĒZ Shots\nEuphoria, clarity & relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy straight, over ice, or mix with your favorite mocktail",
     "price": 20000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Shots_AltHero.jpg?v=1750808476",
@@ -2330,30 +1811,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9767791395113",
     "title": "AM to PM Sampler Pack",
     "slug": "am-to-pm-sampler-pack",
-    "sku": "TON-ADP-0003",
+    "sku": "VAY-ADP-0003",
     "description": "Experience our newest adaptogen blends! Our signature non-infused trio, Elevate, Dream, and Flow, created for your daily ritual from morning to night. Try our newest flavors: Watermelon Lime and Blueb",
-    "longDescription": "Experience our newest adaptogen blends! Our signature non-infused trio, Elevate, Dream, and Flow, created for your daily ritual from morning to night. Try our newest flavors: Watermelon Lime and Blueberry Lotus, plus award-winning Lemon Elderflower. For a limited time get discounted shipping + FREE 4-pack of Flow!",
+    "longDescription": "Experience our newest adaptogen blends! Our signature non-infused trio, Elevate, Dream, and Flow, created for your daily ritual from morning to night. Try our newest flavors: Watermelon Lime and Blueberry Lotus, plus award-winning Lemon Elderflower.",
     "price": 4000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_aa80d60e-5fbd-4547-a3b1-b6c80e4a6caf.jpg?v=1758316645",
@@ -2372,35 +1842,24 @@ export const products: Product[] = [
     "variants": [
       {
         "id": "50718228578601",
-        "title": "8 Pack + FREE 4-Pack of Flow",
+        "title": "8 Pack",
         "price": 4000,
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9732794876201",
     "title": "Functional Trio",
     "slug": "adaptogen-trio",
-    "sku": "TON-ADP-0004",
-    "description": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-",
-    "longDescription": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \n\n3 Way split of Flow, Elevate &amp; Dream\nDiscover your favorite blend of uplifting, relaxing and social tonics\nFlavors: Lemon Elderflower, Strawberry Mango, Cherry Chamomile\n\nTHC &amp; CBD FREE",
+    "sku": "VAY-ADP-0004",
+    "description": "3 Way split of Flow, Elevate & Dream\nDiscover your favorite blend of uplifting, relaxing and social tonics\nFlavors: Lemon Elderflower, Strawberry Mango, Cherry Chamomile\n\nTHC & CBD FREE",
+    "longDescription": "3 Way split of Flow, Elevate & Dream\nDiscover your favorite blend of uplifting, relaxing and social tonics\nFlavors: Lemon Elderflower, Strawberry Mango, Cherry Chamomile\n\nTHC & CBD FREE",
     "price": 6000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/AdaptogenTrio.jpg?v=1770061682",
@@ -2446,30 +1905,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9692000715049",
     "title": "Elevate | Adaptogen Infused Social Tonic | Wholesale | 24-Pack",
     "slug": "elevate-wholesale",
-    "sku": "TON-NRG-0002",
+    "sku": "VAY-NRG-0002",
     "description": "BRĒZ Elevate is a delightful adaptogen tonic that leaves you feeling motivated, clear, and uplifted. \n- Relieving, focused, social, and uplifting- 80mg Guayusa Caffeine, Cordyceps, Maca, Ginseng- Spar",
-    "longDescription": "BRĒZ Elevate is a delightful adaptogen tonic that leaves you feeling motivated, clear, and uplifted. \n- Relieving, focused, social, and uplifting- 80mg Guayusa Caffeine, Cordyceps, Maca, Ginseng- Sparkling Strawberry Mango- THC &amp; CBD FREE \nVegan, non-GMO, gluten-free\n355ml | 12 fl oz",
+    "longDescription": "BRĒZ Elevate is a delightful adaptogen tonic that leaves you feeling motivated, clear, and uplifted. \n- Relieving, focused, social, and uplifting- 80mg Guayusa Caffeine, Cordyceps, Maca, Ginseng- Sparkling Strawberry Mango- THC & CBD FREE \nVegan, non-GMO, gluten-free\n355ml | 12 fl oz",
     "price": 7600,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Elevate-Updated.jpg?v=1747814355"
@@ -2487,30 +1935,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9692428402985",
     "title": "Elevate",
     "slug": "elevate",
-    "sku": "TON-NRG-0003",
-    "description": "Clean energy &amp; mental clarity — without the crash\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca &amp; Ginseng for sustained focus\nBright strawberry with tropical mango finish\nCBD &amp; ",
-    "longDescription": "Clean energy &amp; mental clarity — without the crash\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca &amp; Ginseng for sustained focus\nBright strawberry with tropical mango finish\nCBD &amp; THC-Free",
+    "sku": "VAY-NRG-0003",
+    "description": "Clean energy & mental clarity — without the crash\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca & Ginseng for sustained focus\nBright strawberry with tropical mango finish\nCBD & THC-Free",
+    "longDescription": "Clean energy & mental clarity — without the crash\n80mg natural caffeine from Guayusa plant\nCordyceps, Maca & Ginseng for sustained focus\nBright strawberry with tropical mango finish\nCBD & THC-Free",
     "price": 2000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_1_5.jpg?v=1757614870",
@@ -2568,30 +2005,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9692428075305",
     "title": "Dream",
     "slug": "dream",
-    "sku": "TON-ADP-0005",
-    "description": "Relaxing &amp; calming tonic to support natural rest\nReishi, Tart Cherry, and Chamomile to help you unwind\nRich cherry flavor with soothing chamomile finish\nCBD &amp; THC-FREE",
-    "longDescription": "Relaxing &amp; calming tonic to support natural rest\nReishi, Tart Cherry, and Chamomile to help you unwind\nRich cherry flavor with soothing chamomile finish\nCBD &amp; THC-FREE",
+    "sku": "VAY-ADP-0005",
+    "description": "Relaxing & calming tonic to support natural rest\nReishi, Tart Cherry, and Chamomile to help you unwind\nRich cherry flavor with soothing chamomile finish\nCBD & THC-FREE",
+    "longDescription": "Relaxing & calming tonic to support natural rest\nReishi, Tart Cherry, and Chamomile to help you unwind\nRich cherry flavor with soothing chamomile finish\nCBD & THC-FREE",
     "price": 2000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_1_2.jpg?v=1757614667",
@@ -2649,168 +2075,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9706191290665",
-    "title": "OG + Free 4-Pack Shots",
-    "slug": "welcome-offer-og-free-4-pack-shots",
-    "sku": "TON-MSH-0004",
-    "description": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-",
-    "longDescription": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \nYour evening companion after a demanding day. 5mg micronized THC &amp; 10mg CBD with Lion's Mane delivers that sweet spot between relaxation and focus. Lemon &amp; elderflower flavor creates a ritual worth savoring.\n\nWhat's Included:\n\n✓ 8-pack of OG 12oz cans ($48 Value)\n\n\n✓ Free  4-Pack of Shots ($24 Value)\n\n\n✓ Discounted  Shipping ($10 Value)\n\n\n✓Refill ships monthly for $38.40 + shipping",
-    "price": 4800,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OGSH.jpg?v=1747927494",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/12oz_Nutrition_Facts_d8fee993-75e8-4938-a383-775a6364e573.jpg?v=1749683463"
-    ],
-    "category": "Mushroom Wellness",
-    "categorySlug": "mushroom-wellness",
-    "tags": [
-      "Free Ship",
-      "restricted-state-5mg",
-      "Verify_Age",
-      "Welcome"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "50383936094505",
-        "title": "8-Pack + 4-Pack",
-        "price": 4800,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9705278603561",
-    "title": "OG + Free 4-Pack OG",
-    "slug": "welcome-offer-og-free-4-pack-og",
-    "sku": "TON-MSH-0005",
-    "description": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-",
-    "longDescription": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \nYour evening companion after a demanding day. 5mg micronized THC &amp; 10mg CBD with Lion's Mane delivers that sweet spot between relaxation and focus. Lemon &amp; elderflower flavor creates a ritual worth savoring.\n\nWhat's Included:\n\n✓ 8-pack of OG 12oz cans ($48 Value)\n\n\n✓ Free 4-Pack of OG ($24 Value)\n\n\n✓ Discounted  Shipping ($10 Value)\n\n\n✓Refill ships monthly for $38.40 + shipping",
-    "price": 4800,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OGOG4.jpg?v=1749760814"
-    ],
-    "category": "Mushroom Wellness",
-    "categorySlug": "mushroom-wellness",
-    "tags": [
-      "restricted-state-5mg",
-      "Verify_Age",
-      "Welcome"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "50384064610601",
-        "title": "8-Pack + 4-Pack",
-        "price": 4800,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9705236463913",
-    "title": "Spirit + Free 4-Pack of Shots",
-    "slug": "welcome-offer-spirit-free-4-pack",
-    "sku": "TON-ADP-0006",
-    "description": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-",
-    "longDescription": ".product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n      color: #000;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \n\n    \n    .product-description {\n      margin-bottom: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .product-inclusions {\n      margin-top: 10px;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .list-item {\n      display: flex;\n      align-items: baseline;\n      font-family: \"PP Fragment, Sans Regular\" !important;\n    }\n    \n    .checkmark {\n      color: #4CAF50;\n      margin-right: 8px;\n      font-weight: bold;\n    }\n    \n    .value {\n      color: #666;\n    }\n    \n    .strong {\n      font-weight: bold;\n    }\n  \nTransform any moment into an occasion. Each 50ml shot delivers 5mg THC, 10mg CBD &amp; Lion's Mane in a vibrant lemon, elderflower &amp; agave blend. Perfect for mocktail experimentation, sipping neat, or enjoying over ice. Spirit includes up to 30 servings depending on dosage.\n\nWhat's Included:\n\n✓ 1x Bottle of Spirit ($69 Value)\n\n\n✓ Free  4-Pack of Shots ($24 Value)\n\n\n✓ Discounted  Shipping ($10 Value)\n\n\n✓Refill ships monthly for $55.20 + shipping",
-    "price": 6900,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/SPSH.jpg?v=1747927532",
-      "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/IMG-8554.webp?v=1747927532"
-    ],
-    "category": "Adaptogen Lattes",
-    "categorySlug": "adaptogen-lattes",
-    "tags": [
-      "restricted-state-spirit",
-      "Verify_Age",
-      "Welcome"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "50384060973353",
-        "title": "1x Spirit + 4-Pack",
-        "price": 6900,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9694490296617",
     "title": "Flow",
     "slug": "flow",
-    "sku": "TON-MSH-0006",
-    "description": "Relieving, social, and uplifting\n\n Lion’s Mane, Cacao, Black Seed Oil, L-Theanine\n\nSparkling with notes of Italian lemon and Elderflower\n\nTHC &amp; CBD FREE",
-    "longDescription": "Relieving, social, and uplifting\n\n Lion’s Mane, Cacao, Black Seed Oil, L-Theanine\n\nSparkling with notes of Italian lemon and Elderflower\n\nTHC &amp; CBD FREE",
+    "sku": "VAY-MSH-0006",
+    "description": "Relieving, social, and uplifting\n\n Lion’s Mane, Cacao, Black Seed Oil, L-Theanine\n\nSparkling with notes of Italian lemon and Elderflower\n\nTHC & CBD FREE",
+    "longDescription": "Relieving, social, and uplifting\n\n Lion’s Mane, Cacao, Black Seed Oil, L-Theanine\n\nSparkling with notes of Italian lemon and Elderflower\n\nTHC & CBD FREE",
     "price": 2000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_5_f504e07e-b344-4f72-abae-4cea085ef7bf.jpg?v=1767138594",
@@ -2885,30 +2162,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9694489051433",
     "title": "OG Extra Strength",
     "slug": "og-extra-strength",
-    "sku": "TON-MSH-0007",
-    "description": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n10 mg micronized THC, 20mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSub",
-    "longDescription": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n10 mg micronized THC, 20mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
+    "sku": "VAY-MSH-0007",
+    "description": "Euphoria, clarity & relaxation with no hangovers or regrets\n10 mg micronized THC, 20mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle ",
+    "longDescription": "Euphoria, clarity & relaxation with no hangovers or regrets\n10 mg micronized THC, 20mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
     "price": 2800,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/OGX_Front.png?v=1748018853",
@@ -2985,30 +2251,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9694487970089",
     "title": "OG",
     "slug": "og",
-    "sku": "TON-MSH-0008",
-    "description": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSub",
-    "longDescription": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
+    "sku": "VAY-MSH-0008",
+    "description": "Euphoria, clarity & relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle ",
+    "longDescription": "Euphoria, clarity & relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD\n2200mg Lion’s Mane (33mg Lion’s Mane extract) \n\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
     "price": 2400,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_1_6.jpg?v=1770789807",
@@ -3086,30 +2341,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9684192297257",
     "title": "The Everyday",
     "slug": "the-everyday",
-    "sku": "TON-MSH-0009",
-    "description": "Two-way split of OG Micro + Shots\n\nEuphoria, clarity &amp; relaxation with no hangovers or regrets\n\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lem",
-    "longDescription": "Two-way split of OG Micro + Shots\n\nEuphoria, clarity &amp; relaxation with no hangovers or regrets\n\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
+    "sku": "VAY-MSH-0009",
+    "description": "Two-way split of OG Micro + Shots\n\nEuphoria, clarity & relaxation with no hangovers or regrets\n\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon a",
+    "longDescription": "Two-way split of OG Micro + Shots\n\nEuphoria, clarity & relaxation with no hangovers or regrets\n\n2.5mg THC, 5mg CBD\n1600mg Lion's Mane (25mg Lion's Mane extract)\nSparkling with notes of Italian lemon and Elderflower\nSubtle enough for mom to try, or stackable for your ideal experience",
     "price": 8800,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/The_Everyday.jpg?v=1745091341",
@@ -3151,30 +2395,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9682647154985",
     "title": "Shots",
     "slug": "shots",
-    "sku": "TON-MSH-0010",
-    "description": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy",
-    "longDescription": "Euphoria, clarity &amp; relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy straight, over ice, or mix with your favorite mocktail",
+    "sku": "VAY-MSH-0010",
+    "description": "Euphoria, clarity & relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy str",
+    "longDescription": "Euphoria, clarity & relaxation with no hangovers or regrets\n5mg THC, 10mg CBD, 2200mg Lion’s Mane per shot (50ml / 1.69oz)\nNotes of Italian lemon, elderflower, and agave with a stronger bite\nEnjoy straight, over ice, or mix with your favorite mocktail",
     "price": 2400,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Image_1_857658e4-c2f2-4ed6-b7e9-1a6eca4b2a60.jpg?v=1757614387",
@@ -3227,30 +2460,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8917334622505",
     "title": "Flow | 12oz | 33mg Lion's Mane | Wholesale | 24 cans",
     "slug": "copy-of-lions-mane-7-5oz",
-    "sku": "TON-MSH-0011",
-    "description": "Clarity, motivation, and relief\n2200mg Lion’s Mane (33mg Extract)\nSparkling with notes of Italian lemon and Elderflower\nVegan, non-GMO, gluten-free\nOnly 35 Calories\nTHC &amp; CBD FREE",
-    "longDescription": "Clarity, motivation, and relief\n2200mg Lion’s Mane (33mg Extract)\nSparkling with notes of Italian lemon and Elderflower\nVegan, non-GMO, gluten-free\nOnly 35 Calories\nTHC &amp; CBD FREE",
+    "sku": "VAY-MSH-0011",
+    "description": "Clarity, motivation, and relief\n2200mg Lion’s Mane (33mg Extract)\nSparkling with notes of Italian lemon and Elderflower\nVegan, non-GMO, gluten-free\nOnly 35 Calories\nTHC & CBD FREE",
+    "longDescription": "Clarity, motivation, and relief\n2200mg Lion’s Mane (33mg Extract)\nSparkling with notes of Italian lemon and Elderflower\nVegan, non-GMO, gluten-free\nOnly 35 Calories\nTHC & CBD FREE",
     "price": 7600,
     "images": [
       "https://cdn.shopify.com/s/files/1/0726/1401/9369/files/Flow-Updated.jpg?v=1747813248",
@@ -3271,28 +2493,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8493165642025",
     "title": "OG | 12oz Lemon Elderflower | 5 MG THC, 10MG CBD, 50 MG Lion's Mane | Wholesale | 24 cans",
     "slug": "copy-of-lemon-elderflower-7-5oz-1-case-24-cans-2-5mg-thc-5mg-cbd-25mg-lions-mane",
-    "sku": "TON-MSH-0012",
+    "sku": "VAY-MSH-0012",
     "description": "Euphoria, clarity, and relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD, and 50 mg Lion’s Mane from 3200mg fruiting bodies\nSparkling with notes of Italian lemon and elderflower\nS",
     "longDescription": "Euphoria, clarity, and relaxation with no hangovers or regrets\n5 mg micronized THC, 10 mg CBD, and 50 mg Lion’s Mane from 3200mg fruiting bodies\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal high\nVegan, non-GMO, gluten-free, and only 50 calories\n330 ml / 12 fl. oz per can",
     "price": 9200,
@@ -3313,28 +2524,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8493106889001",
     "title": "OG Micro | 7.5oz Lemon Elderflower | 2.5 MG THC, 5MG CBD, 25 MG Lion's Mane | Wholesale | 24 cans",
     "slug": "lemon-elderflower-1-case-24-cans-of-7-5oz-2-5mg-thc-5mg-cbd-25mg-lions-mane",
-    "sku": "TON-MSH-0013",
+    "sku": "VAY-MSH-0013",
     "description": "Euphoria, clarity, and relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD, and 25mg Lion's Mane (from 1600mg fruiting bodies)\nSparkling with notes of Italian lemon and elderflower\nSubtle enoug",
     "longDescription": "Euphoria, clarity, and relaxation with no hangovers or regrets\n2.5mg THC, 5mg CBD, and 25mg Lion's Mane (from 1600mg fruiting bodies)\nSparkling with notes of Italian lemon and elderflower\nSubtle enough for mom to try, or stackable for your ideal high\nVegan, non-GMO, gluten-free\n222 ml / 7.5 fl. oz per can",
     "price": 7800,
@@ -3355,182 +2555,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10383557230776",
-    "title": "Strawberry Lemonade Collagen Peptides",
-    "slug": "strawberry-lemonade",
-    "sku": "TON-COL-0002",
-    "description": "Enjoy a refreshing delight to your daily collagen routine with the bright, refreshing taste of Vital Proteins® Strawberry Lemonade Collagen Peptides. Each 3 Tbsp serving delivers 20g of bovine collage",
-    "longDescription": "Enjoy a refreshing delight to your daily collagen routine with the bright, refreshing taste of Vital Proteins® Strawberry Lemonade Collagen Peptides. Each 3 Tbsp serving delivers 20g of bovine collagen to help you look, feel and move your best.** Mixes easily and tastes great in water for a delicious boost any time of day.",
-    "price": 2199,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_CPSL10oz.jpg?v=1777311039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPSL10oz_308640eb-0b34-4dc7-8018-83549019a19c.jpg?v=1777314078",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_CPSL10oz.jpg?v=1777311039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_CPSL10oz.jpg?v=1777311040",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/6_Benefits_CPSL10oz.jpg?v=1777311039"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "new"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "53411616784568",
-        "title": "11.3 oz",
-        "price": 2199,
-        "available": true
-      },
-      {
-        "id": "53676462080184",
-        "title": "20-ct Stick Pack Box",
-        "price": 3900,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10259122028728",
-    "title": "Advanced Collagen Peptides + Creatine - Unflavored",
-    "slug": "advanced-collagen-creatine-unflavored",
-    "sku": "TON-COL-0003",
-    "description": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nWe amped up the benefits of our best-selling collagen. Our Collagen and Creatine blend is formulated to support joints, build muscle and hel",
-    "longDescription": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nWe amped up the benefits of our best-selling collagen. Our Collagen and Creatine blend is formulated to support joints, build muscle and help you recover after exercise.**^ All this while supporting brain health.**‡\n^In combination with resistance exercise\n‡Studies show that creatine may support brain health in vegetarians and aging individuals",
-    "price": 2499,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_ACPCRU_5c9e2ea6-8db1-4434-9aed-d922bc0329e5.jpg?v=1775745530",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_ACPCRU_e779c32a-17be-444d-9d9c-3c6514944610.jpg?v=1775745530",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Comparison_ACPCRU_91f95877-49c6-4a5f-9c6e-e5c599a6c114.jpg?v=1775745530",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_ACPCRU_80d7c6c1-7a95-4fdd-af11-68fd043b3339.jpg?v=1775745530",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_ACPCRU_7aae1e25-a06a-40f6-bcc1-3aefe8f9d6eb.jpg?v=1775745530"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Active Lifestyle",
-      "creatine",
-      "new"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "52993423999160",
-        "title": "10.1oz",
-        "price": 2499,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10259122159800",
-    "title": "Advanced Collagen Peptides + Creatine - Strawberry Lemon",
-    "slug": "advanced-creatine-strawberry-lemon",
-    "sku": "TON-COL-0004",
-    "description": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nWe amped up the benefits of our best-selling collagen. Our Collagen and Creatine blend is formulated to support joints, build muscle and hel",
-    "longDescription": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nWe amped up the benefits of our best-selling collagen. Our Collagen and Creatine blend is formulated to support joints, build muscle and help you recover after exercise.**^ All this while supporting brain health.**‡\n^In combination with resistance exercise\n‡Studies show that creatine may support brain health in vegetarians and aging individuals",
-    "price": 2499,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_ACPCSL.jpg?v=1773681286",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_ACPCRSL.jpg?v=1773681286",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Comparison_ACPCRSL.jpg?v=1773681286",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_ACPCRSL.jpg?v=1773681286",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_ACPCRSL.jpg?v=1773681286"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Active Lifestyle",
-      "creatine",
-      "new",
-      "Skin Hair & Nails"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "52993424916664",
-        "title": "12oz",
-        "price": 2499,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10259122225336",
     "title": "Creatine",
     "slug": "vital-proteins-creatine",
-    "sku": "TON-COL-0005",
-    "description": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nOur Creatine powder is formulated to fuel muscle growth and strength and supports recovery.**^ That way you can train hard and bounce back a",
-    "longDescription": "20% off Creatine products* until 5/24 with code TENNIS.-->\n\nOur Creatine powder is formulated to fuel muscle growth and strength and supports recovery.**^ That way you can train hard and bounce back after exercise.** All this while supporting brain health.**‡\n^In combination with resistance exercise\n‡Studies show that creatine may support brain health in vegetarians and aging individuals\n**These statements have not been evaluated by the Food and Drug Administration. \nThis product is not intended to diagnose, treat, cure, or prevent any disease.",
+    "sku": "VAY-COL-0005",
+    "description": "Our Creatine powder is formulated to fuel muscle growth and strength and supports recovery.**^ That way you can train hard and bounce back a",
+    "longDescription": "Our Creatine powder is formulated to fuel muscle growth and strength and supports recovery.**^ That way you can train hard and bounce back after exercise.** All this while supporting brain health.**‡\n^In combination with resistance exercise\n‡Studies show that creatine may support brain health in vegetarians and aging individuals\n**These statements have not been evaluated by the Food and Drug Administration. \nThis product is not intended to diagnose, treat, cure, or prevent any disease.",
     "price": 2299,
     "images": [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_Creatine_2821bd61-c70a-4d55-a88f-40a37a937f24.jpg?v=1775766021",
@@ -3539,8 +2576,8 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/4_Usage_CR.jpg?v=1775766021",
       "https://cdn.shopify.com/s/files/1/2074/9385/files/6_BENEFITS_CR.jpg?v=1775766021"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Energy & Performance",
+    "categorySlug": "energy-performance",
     "tags": [
       "Active Lifestyle",
       "athletic performance",
@@ -3561,259 +2598,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10259121668280",
-    "title": "Advanced Collagen Peptides + Colostrum + Prebiotic Fiber",
-    "slug": "advanced-collagen-colostrum-fiber",
-    "sku": "TON-GUT-0002",
-    "description": "Our 3-in-1 advanced powder blend. It promotes gut health with prebiotic fiber.** It supports your immune system with bovine colostrum.** It also features Verisol® Collagen to reduce fine lines and wri",
-    "longDescription": "Our 3-in-1 advanced powder blend. It promotes gut health with prebiotic fiber.** It supports your immune system with bovine colostrum.** It also features Verisol® Collagen to reduce fine lines and wrinkles in just 30 days**",
-    "price": 3599,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CPACLPF_1.jpg?v=1775767160",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_ACPCLPF.jpg?v=1775767160",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Comparison_ACPCLPF.jpg?v=1775767160",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_ACPCLPF.jpg?v=1775767160",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_ACPCLPF.jpg?v=1775767160"
-    ],
-    "category": "Gut Health",
-    "categorySlug": "gut-health",
-    "tags": [
-      "new"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "52993422590136",
-        "title": "5oz",
-        "price": 3599,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10233359532216",
-    "title": "Collagen Sparkling Water",
-    "slug": "collagen-sparkling-waters",
-    "sku": "TON-COL-0006",
-    "description": "Sip your way to better skin health in as little as 30 days.\n\nUpgrade your hydration with Vital Proteins Collagen Sparkling Water, a refreshing, fruit-flavored sparkling water made with clinically back",
-    "longDescription": "Sip your way to better skin health in as little as 30 days.\n\nUpgrade your hydration with Vital Proteins Collagen Sparkling Water, a refreshing, fruit-flavored sparkling water made with clinically backed VERISOL® collagen peptides and Vitamin C. Designed for daily use, this sparkling collagen drink works as good as it tastes, with 0g sugar and no artificial sweeteners.\n\nPerfect for anyone looking to support skin health while enjoying a light, refreshing beverage, this Collagen Sparkling Water helps start improving skin health in just 30 days when consumed daily.",
-    "price": 2999,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_CSW_SB.jpg?v=1772047066",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_CSW_SB.jpg?v=1772047066",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CSW_SB.jpg?v=1772047066",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_CSW_SB.jpg?v=1772047066",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_BENEFITS_CSW_SB.jpg?v=1772047066"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Collagen",
-      "Collagen Sparkling Water",
-      "new",
-      "non-dtc",
-      "sparkle",
-      "Sparkling Waters"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "53600203931832",
-        "title": "Strawberry Blossom / 12-ct",
-        "price": 2999,
-        "available": true
-      },
-      {
-        "id": "52886364029112",
-        "title": "Strawberry Blossom / Single",
-        "price": 999,
-        "available": false
-      },
-      {
-        "id": "53600203964600",
-        "title": "Lemon Lime / 12-ct",
-        "price": 2999,
-        "available": true
-      },
-      {
-        "id": "52886364061880",
-        "title": "Lemon Lime / Single",
-        "price": 999,
-        "available": false
-      },
-      {
-        "id": "53600203997368",
-        "title": "Blood Orange / 12-ct",
-        "price": 2999,
-        "available": true
-      },
-      {
-        "id": "52886364094648",
-        "title": "Blood Orange / Single",
-        "price": 999,
-        "available": false
-      },
-      {
-        "id": "53600204030136",
-        "title": "Variety Pack / 12-ct",
-        "price": 2999,
-        "available": false
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10184333885624",
-    "title": "Enhanced Collagen Complex",
-    "slug": "enhanced-collagen-complex",
-    "sku": "TON-COL-0007",
-    "description": "Vital Proteins® Enhanced Collagen Complex Capsules with clinically studied BioCell Collagen® is a convenient, premium, powerhouse blend comprised of collagen, chondroitin sulfate, and hyaluronic acid ",
-    "longDescription": "Vital Proteins® Enhanced Collagen Complex Capsules with clinically studied BioCell Collagen® is a convenient, premium, powerhouse blend comprised of collagen, chondroitin sulfate, and hyaluronic acid designed to support skin health, joint health and mobility from the inside out.\n\nTake 2 capsules 1-2x a day, at any time of day (60 total capsules per bottle).\n\nBioCell CollagenTM, and BioCell Collagen®, variously in name and/or design, are trademarks of BioCell Technology, LLC, and are registered in various jurisdictions.",
-    "price": 4500,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_PDP_ECC.jpg?v=1767632228",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_HERO_CP_Capsules.jpg?v=1767632229",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_COMPARISON_ECC.jpg?v=1767632298",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_ECC.jpg?v=1767632228",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_ECC.jpg?v=1767632228"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Capsules",
-      "healthy joints",
-      "healthy skin",
-      "new",
-      "skin elasticity"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "52442887094456",
-        "title": "60 Capsules",
-        "price": 4500,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10070377595064",
-    "title": "Active Complex - with FORTIGEL® & AquaLOX®",
-    "slug": "active-complex",
-    "sku": "TON-COL-0008",
-    "description": "Our Active Complex supports joint mobility, improves joint comfort, and reduces muscle soreness in less than 2 weeks.**† Vital Proteins Active Complex includes FORTIGEL® and AquaLOX®, ingredients that",
-    "longDescription": "Our Active Complex supports joint mobility, improves joint comfort, and reduces muscle soreness in less than 2 weeks.**† Vital Proteins Active Complex includes FORTIGEL® and AquaLOX®, ingredients that are recognized for their role in supporting joint health and mobility.\nOur collagen peptides are sourced from the hides of grass-fed, pasture-raised bovine to ensure a high-quality source of this powerful ingredient. Includes FORTIGEL®, a specially processed collagen that has been clinically shown when taken over time to help reduce knee pain during exercise in fit, active individuals and AquaLOX® which helps reduce muscle soreness in less than two weeks.**†\nJust mix one serving in your daily coffee, tea, smoothie, and the like.\n†Based on use of AquaLOX® in association with exercise.**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.",
-    "price": 2999,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_ActiveComplex.png?v=1756323140",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_Lifestyle_ActiveComplex.png?v=1756323142",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_ActiveComplex.jpg?v=1756323140",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_ActiveComplex.png?v=1756323140",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_BENEFITS_ActiveComplex.png?v=1756323140"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "51736288788664",
-        "title": "10.37 oz",
-        "price": 2999,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "10669156038",
     "title": "Beef Liver - Capsules",
     "slug": "beef-liver-capsules",
-    "sku": "TON-COL-0009",
+    "sku": "VAY-COL-0009",
     "description": "Liver is nature's most concentrated source of vitamin A and is a vital nutrient for skin health. Vital Proteins® Beef Liver capsules are sourced from grass-fed cows.",
     "longDescription": "Liver is nature's most concentrated source of vitamin A and is a vital nutrient for skin health. Vital Proteins® Beef Liver capsules are sourced from grass-fed cows.",
     "price": 3800,
@@ -3824,8 +2619,8 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_BeefLiver-10oz_e5bf2474-3bdb-4c7d-81f4-abd84496cb3e.jpg?v=1782158058",
       "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_BeefLiver_Capsules.jpg?v=1729185707"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Wellness Essentials",
+    "categorySlug": "wellness-essentials",
     "tags": [
       "beef liver",
       "beef liver capsules",
@@ -3846,561 +2641,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10669820614",
-    "title": "Beef Gelatin - Unflavored",
-    "slug": "beef-gelatin",
-    "sku": "TON-COL-0010",
-    "description": "Vital Proteins® Beef Gelatin is sourced from the hides of pasture-raised, grass-fed bovine. Unlike our Collagen Peptides, this gelatin powder gels in cold liquids, serving as a thickening agent in rec",
-    "longDescription": "Vital Proteins® Beef Gelatin is sourced from the hides of pasture-raised, grass-fed bovine. Unlike our Collagen Peptides, this gelatin powder gels in cold liquids, serving as a thickening agent in recipes.",
-    "price": 3000,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_BG10oz.jpg?v=1771003650",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_BG.jpg?v=1771003651",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_BG10oz.jpg?v=1771003650",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_BG10oz.jpg?v=1771003936",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_BG10oz.jpg?v=1771003936"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "beef gelatin",
-      "beef gelatin powder",
-      "Collagen",
-      "Digestion",
-      "gluten free",
-      "grass fed gelatin",
-      "on the go",
-      "Packets",
-      "Stick Pack",
-      "Stick Packs",
-      "Sticks",
-      "to go",
-      "Travel"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "43402893126",
-        "title": "16oz",
-        "price": 3000,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "6784662044856",
-    "title": "Chocolate Collagen Peptides",
-    "slug": "chocolate-collagen-peptides",
-    "sku": "TON-COL-0011",
-    "description": "Collagen for your wellness goals. Chocolate for your taste buds. Craving a real treat? Scoop up our Chocolate Collagen Peptides, a decadent pairing with benefits you’ll always crave. Just stir into yo",
-    "longDescription": "Collagen for your wellness goals. Chocolate for your taste buds. Craving a real treat? Scoop up our Chocolate Collagen Peptides, a decadent pairing with benefits you’ll always crave. Just stir into your favorite beverage or recipe &amp; enjoy.\n \nProp 65 Product Disclosure",
-    "price": 2700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CPC10_Paper.jpg?v=1784140248",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPC10oz.jpg?v=1784140249",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CPC10oz.jpg?v=1784140244",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_NewLook_CPC10oz-1.jpg?v=1784140552",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_CPC10oz.jpg?v=1784140247"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Bestseller"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "40108721832120",
-        "title": "13.5oz Canister",
-        "price": 2700,
-        "available": true
-      },
-      {
-        "id": "40108721864888",
-        "title": "26.8oz Canister",
-        "price": 4700,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9950286839992",
-    "title": "Chocolate Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
-    "slug": "chocolate-collagen-peptides-advanced",
-    "sku": "TON-COL-0012",
-    "description": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints**, our Collagen Peptides Advanced powder boasts ",
-    "longDescription": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints**, our Collagen Peptides Advanced powder boasts hyaluronic acid and vitamin C, powerhouse ingredients that provide glowing wellness benefits now in a classically decadent flavor, Chocolate.\nMade With You In Mind: Certified Kosher.",
-    "price": 4700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CPAC20oz.png?v=1765299039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPAC-20oz.jpg?v=1765299039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CPAC-20oz.jpg?v=1765299039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_NewLook_CPAC-20oz_4cf8053e-eab0-4b9c-89db-9a8136e52fef.png?v=1765299039",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_CPAC-20oz.jpg?v=1765299039"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Collagen",
-      "Collagen Peptides",
-      "collagen peptides powder",
-      "collagen powder",
-      "collagen supplements",
-      "flavored collagen"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "51098061996216",
-        "title": "24.7oz",
-        "price": 4700,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "7275207983288",
-    "title": "Collagen Peptides - Unflavored",
-    "slug": "vp-collagen-peptides",
-    "sku": "TON-COL-0013",
-    "description": "a {\n    text-decoration: none;\n    color: #464feb;\n}\ntr th, tr td {\n    border: 1px solid #e6e6e6;\n}\ntr th {\n    background-color: #f5f5f5;\n}\n\nFor wellness made easy. One serving daily support healthy",
-    "longDescription": "a {\n    text-decoration: none;\n    color: #464feb;\n}\ntr th, tr td {\n    border: 1px solid #e6e6e6;\n}\ntr th {\n    background-color: #f5f5f5;\n}\n\nFor wellness made easy. One serving daily support healthy hair, skin, nails, bones and joints.**^\n \nCollagen Peptides ships in our NEW paperboard canisters. It’s the same collagen you love, now with 90% less plastic.ᵠ Ultimately all Vital Proteins collagen peptide powder varieties will transition from plastic packaging to paper-based canisters. Click here for more information.\n \n ᵠTechnically, it’s made of 80% paperboard with over 90% plastic reduction across all canister offerings based on 2023 numbers versus the amount of plastic in the same number of canisters in 2025.",
-    "price": 2700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CP10_Paper.jpg?v=1762971264",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_CP10_Paper.jpg?v=1762971264",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_CP10_Paper.jpg?v=1762971264",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_SPF_CP10_Paper_7192cd35-7ff8-44b1-b137-4648367c3602.jpg?v=1762971264",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/6_BENEFITS_CP10_Paper.jpg?v=1762971264"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Bestseller"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "42163184828600",
-        "title": "9.33oz",
-        "price": 2700,
-        "available": true
-      },
-      {
-        "id": "53482588111032",
-        "title": "19.3oz",
-        "price": 4500,
-        "available": true
-      },
-      {
-        "id": "42255898902712",
-        "title": "5oz",
-        "price": 1500,
-        "available": true
-      },
-      {
-        "id": "48665376030904",
-        "title": "20-ct Stick Pack Box",
-        "price": 3900,
-        "available": false
-      },
-      {
-        "id": "51226297729208",
-        "title": "8-ct Stick Pack Box",
-        "price": 1347,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10675061574",
-    "title": "Cartilage Collagen - Capsules",
-    "slug": "cartilage-collagen",
-    "sku": "TON-COL-0014",
-    "description": "Vital Proteins' Cartilage Collagen is rich in Type II Collagen Peptides and Glycosaminoglycans, including naturally occurring Chondroitin Sulfate. (We know it's a mouthful, but trust us...it's awesome",
-    "longDescription": "Vital Proteins' Cartilage Collagen is rich in Type II Collagen Peptides and Glycosaminoglycans, including naturally occurring Chondroitin Sulfate. (We know it's a mouthful, but trust us...it's awesome.)",
-    "price": 4100,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_Cartliage_Capsules_5ed6e470-d98c-4d87-a54c-73f11f99254e.jpg?v=1729187549",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_Lifestyle_Cartliage_Capsules_473ee553-3491-4d3e-a851-6c2253a5f517.jpg?v=1729187550",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Cartliage_Capsules-ComparisonChart.jpg?v=1729187589",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF__Cartliage_Capsules.jpg?v=1782717477",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_Cartliage_Capsules.jpg?v=1729187589"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Capsules",
-      "cartilage collagen",
-      "cartilage collagen pills",
-      "Collagen",
-      "Fitness",
-      "gelatin capsule",
-      "gluten free",
-      "Joints",
-      "type 2"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "21585379262524",
-        "title": "120 Capsules",
-        "price": 4100,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "6588016623800",
-    "title": "Collagen Gummies",
-    "slug": "collagen-gummies",
-    "sku": "TON-COL-0015",
-    "description": "p {\n    color:#183f86!important;\n  }\n\nWe’ve put the benefits of collagen into a delicious, grape-flavored gummy that improves skin, hair &amp; nails** and reduces fine lines &amp; wrinkles.**^^After 8",
-    "longDescription": "p {\n    color:#183f86!important;\n  }\n\nWe’ve put the benefits of collagen into a delicious, grape-flavored gummy that improves skin, hair &amp; nails** and reduces fine lines &amp; wrinkles.**^^After 8 weeks of supplementation with VERISOL® bioactive collagen",
-    "price": 1275,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CollagenGummies-Grape_Gray.jpg?v=1729716557",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CollagenGummies-Grape.jpg?v=1729716557",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_Gummies_Grape.jpg?v=1729716557",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_CollagenGummies-Grape.jpg?v=1762972870",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_CollagenGummies-Grape.jpg?v=1762972870"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "collagen gummies",
-      "non-dtc"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "39454952554680",
-        "title": "Grape",
-        "price": 1275,
-        "available": true
-      },
-      {
-        "id": "48666073202872",
-        "title": "Raspberry",
-        "price": 1275,
-        "available": true
-      },
-      {
-        "id": "53675139760312",
-        "title": "2-Pack Raspberry",
-        "price": 0,
-        "available": false
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "6169020793016",
-    "title": "Collagen Peptides - Capsules",
-    "slug": "collagen-peptides-360-capsules",
-    "sku": "TON-COL-0016",
-    "description": "This collagen peptides powder inside these capsules is sourced from the hides of grass-fed, pasture-raised bovine to ensure a high quality ingredient.",
-    "longDescription": "This collagen peptides powder inside these capsules is sourced from the hides of grass-fed, pasture-raised bovine to ensure a high quality ingredient.",
-    "price": 4100,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CP_Capsules_Capsules.jpg?v=1729616838",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CP_Capsules_304c27e7-e7b1-473f-9c82-6e8f9bac206c.jpg?v=1729616837",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_CP_Capsules-ComparisonChart.jpg?v=1729616886",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_CP_Capsules_SPF_CP-10oz_d3c380b4-5b5f-4733-b6d2-4e6b4c5378e7.jpg?v=1782717073",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_CP_Capsules.jpg?v=1729616885"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Capsules",
-      "Collagen",
-      "collagen capsules",
-      "Collagen Peptides",
-      "collagen supplements",
-      "Dairy Free",
-      "gelatin capsule",
-      "gluten free",
-      "hair skin and nails",
-      "hair skin and nails pills",
-      "hair skin and nails supplements",
-      "healthy bones",
-      "healthy hair",
-      "healthy joints",
-      "healthy skin",
-      "Joints"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "37999244804280",
-        "title": "360",
-        "price": 4100,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10668353350",
-    "title": "Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
-    "slug": "collagen-peptides",
-    "sku": "TON-COL-0017",
-    "description": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints,** our Collagen Peptides Advanced powder boasts ",
-    "longDescription": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints,** our Collagen Peptides Advanced powder boasts hyaluronic acid and vitamin C, powerhouse ingredients that provide glowing wellness benefits.\n\nMade With You In Mind: Certified Kosher.\n\nLids and labels for 9.33 oz. and 20 oz. may vary. There will no longer be a perforated rip tie. The contents of the product remain unchanged and the product has not been opened.",
-    "price": 2999,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_CPAdvanced10oz.png?v=1762272485",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPAdvanced10oz.jpg?v=1762272485",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Comparison_CPAdvanced10oz.jpg?v=1762272485",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_CPAdvanced10oz.jpg?v=1762272485",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_CPAdvanced10oz.jpg?v=1762272485"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Bestseller",
-      "Capsules",
-      "Collagen",
-      "Collagen Peptides",
-      "collagen peptides powder",
-      "collagen powder",
-      "collagen protein",
-      "collagen supplements",
-      "gluten free",
-      "grass fed collagen",
-      "Group 4",
-      "Joints",
-      "meta-related-collection-best-sellers",
-      "on the go",
-      "Packets",
-      "Peptides",
-      "Skin Hair & Nails",
-      "Stick Pack",
-      "Stick Packs",
-      "Sticks",
-      "to go",
-      "Topseller",
-      "Travel",
-      "trending"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "31900889153596",
-        "title": "9.33oz with HA + Vitamin C",
-        "price": 2999,
-        "available": true
-      },
-      {
-        "id": "43393712134",
-        "title": "20oz with HA + Vitamin C",
-        "price": 4999,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9238634594488",
-    "title": "Collagen Peptides Beauty Edition**",
-    "slug": "collagen-peptides-beauty-edition",
-    "sku": "TON-COL-0018",
-    "description": "Better. Beauty. Bottled. Our beauty edition combines collagen peptides with beauty-supporting ingredients for an elevated beauty routine.**^",
-    "longDescription": "Better. Beauty. Bottled. Our beauty edition combines collagen peptides with beauty-supporting ingredients for an elevated beauty routine.**^",
-    "price": 1500,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CP_Beauty_Capsules.jpg?v=1729014501",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CP_Beauty_Capsules.jpg?v=1729014502",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_SPF_CP_Beauty_Capsules.jpg?v=1729014514",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_Benefits_CP_Beauty_Capsules.jpg?v=1729014514",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_Usage_CP_Beauty_Capsules.jpg?v=1729014514"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "48665882853560",
-        "title": "150-ct Capsule",
-        "price": 1500,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9259250483384",
     "title": "Colostrum",
     "slug": "colostrum",
-    "sku": "TON-GUT-0003",
+    "sku": "VAY-GUT-0003",
     "description": "The benefits of colostrum, without the dry scooping. Our new colostrum capsules enhance your wellness routine, nourish your gut and support your immune health.** Colostrum is a baby mammal's first foo",
     "longDescription": "The benefits of colostrum, without the dry scooping. Our new colostrum capsules enhance your wellness routine, nourish your gut and support your immune health.** Colostrum is a baby mammal's first food, providing nutrients and immune support. Shortly after cows give birth‚ they release colostrum to support growing calves (but don’t worry, cows produce more colostrum than a calf needs; rather than wasting it, we use the excess colostrum).  We call this our Calf-First promise.",
     "price": 4500,
@@ -4424,278 +2675,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9961191538872",
-    "title": "Vanilla Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
-    "slug": "vanilla-collagen-peptides-advanced",
-    "sku": "TON-COL-0019",
-    "description": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints**, our Collagen Peptides Advanced powder boasts ",
-    "longDescription": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints**, our Collagen Peptides Advanced powder boasts hyaluronic acid and vitamin C, powerhouse ingredients that provide glowing wellness benefits now in a smooth and creamy classic flavor, Vanilla.\nMade With You In Mind: Certified Kosher.",
-    "price": 4700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_CPAV-20oz.png?v=1768500573",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPAV-20oz.png?v=1768500573",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CPAV-20oz.png?v=1768500573",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_Usage_CPAV-20oz.png?v=1768500573",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Benefits_CPAV-20oz.png?v=1768500573"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Collagen",
-      "Collagen Peptides",
-      "collagen peptides powder",
-      "collagen powder",
-      "collagen supplements",
-      "flavored collagen"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "51098063175864",
-        "title": "21oz",
-        "price": 4700,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9946312048824",
-    "title": "Ice Pop Collagen Peptides - Limited Edition",
-    "slug": "ice-pop-collagen-peptides",
-    "sku": "TON-COL-0020",
-    "description": "That ice pop from your childhood. Now, in collagen, for your adulthood. Give your routine an upgrade with Ice Pop Collagen Peptides. It's the same 20g of grass-fed, pasture-raised collagen you know an",
-    "longDescription": "That ice pop from your childhood. Now, in collagen, for your adulthood. Give your routine an upgrade with Ice Pop Collagen Peptides. It's the same 20g of grass-fed, pasture-raised collagen you know and love, but in that tasty ice pop flavor.\n\nNot only is Vital Proteins® Ice Pop Collagen Peptides gluten free, but it is also paleo friendly.",
-    "price": 3999,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_POG_IcePop-24oz.jpg?v=1743707518",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_IcePop-24oz.jpg?v=1743707518",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_IcePop-24oz.jpg?v=1743707518",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_BENEFITS_IcePop-24oz.jpg?v=1743707518",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_IcePop-24oz.jpg?v=1743707518"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "LIMITED TIME"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "51031499899064",
-        "title": "26.3 oz",
-        "price": 3999,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9884009660600",
-    "title": "Strawberry Lemon Collagen Peptides Advanced - with Hyaluronic Acid & Vitamin C",
-    "slug": "strawberry-lemon-collagen-peptides-advanced",
-    "sku": "TON-COL-0021",
-    "description": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints,** our Collagen Peptides Advanced powder boasts ",
-    "longDescription": "Looking to boost your scoop? Reach for this thrice-as-nice formula. In addition to collagen, which supports healthy hair, nails, skin, bones and joints,** our Collagen Peptides Advanced powder boasts hyaluronic acid and vitamin C, powerhouse ingredients that provide glowing wellness benefits now in a NEW fresh flavor Strawberry Lemon.\nMade With You In Mind: Certified Kosher.",
-    "price": 2999,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_CPAdvancedSL10oz.png?v=1768499417",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPAdvancedSL10oz.png?v=1768499416",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_SPF_CPAdvancedSL10oz.png?v=1768499415",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_CP-Adv-SL-10oz.png?v=1768499416",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/6_Benefits_CPAdvancedSL10oz.png?v=1768499416"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Collagen",
-      "Collagen Peptides",
-      "collagen peptides powder",
-      "collagen powder",
-      "collagen protein",
-      "collagen supplements",
-      "flavored collagen",
-      "gluten free",
-      "grass fed collagen",
-      "whole 30",
-      "Whole30"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "50706460639416",
-        "title": "10.5oz",
-        "price": 2999,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9209227804856",
-    "title": "Original Collagen Creamer",
-    "slug": "collagen-creamer-original",
-    "sku": "TON-COL-0022",
-    "description": "For a made-without-dairy upgrade to your morning routine, reach for Vital Proteins Collagen Creamer® in Coconut! Packed with 10g of collagen per serving and MCTs from coconut milk powder, this morning",
-    "longDescription": "For a made-without-dairy upgrade to your morning routine, reach for Vital Proteins Collagen Creamer® in Coconut! Packed with 10g of collagen per serving and MCTs from coconut milk powder, this morning staple ensures a peppy start to any day.**",
-    "price": 3100,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CCO10oz.jpg?v=1762280659",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CCO10oz.jpg?v=1762280968",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_CCO10oz.jpg?v=1762280968",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_CCO10oz.jpg?v=1762280968",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_SPF_CCO10oz.jpg?v=1762280968"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "collagen creamer"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "48533766701240",
-        "title": "10.3 oz",
-        "price": 3100,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "9209228689592",
-    "title": "Mocha Collagen Creamer",
-    "slug": "collagen-creamer-mocha-1",
-    "sku": "TON-COL-0023",
-    "description": "For a made-without-dairy upgrade to your morning routine, reach for Vital Proteins Collagen Creamer® in Mocha! Packed with 10g of collagen per serving and MCTs from coconut milk powder, this morning s",
-    "longDescription": "For a made-without-dairy upgrade to your morning routine, reach for Vital Proteins Collagen Creamer® in Mocha! Packed with 10g of collagen per serving and MCTs from coconut milk powder, this morning staple ensures a peppy start to any day.**",
-    "price": 3100,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CCM10oz.jpg?v=1762278858",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CCM10oz.jpg?v=1762279292",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CCM10oz.jpg?v=1762279292",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_NewLook_CCM10oz.jpg?v=1762279292",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_USAGE_CCM10oz.jpg?v=1762279292"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "collagen creamer"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "48533767749816",
-        "title": "11 oz",
-        "price": 3100,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9157012259000",
     "title": "Skin Complex - with Holimel Melon & Hyaluronic Acid",
     "slug": "skin-complex",
-    "sku": "TON-COL-0024",
+    "sku": "VAY-COL-0024",
     "description": "Vital Proteins Skin Complex is an unflavored skin supplement that supports healthy skin.** It’s a powder that works from within and is the perfect complement to SPF in your skincare routine.^^ \n\n**The",
     "longDescription": "Vital Proteins Skin Complex is an unflavored skin supplement that supports healthy skin.** It’s a powder that works from within and is the perfect complement to SPF in your skincare routine.^^ \n\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.   \n\n^^Does not replace the need for sunscreen",
     "price": 2999,
@@ -4706,8 +2696,8 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_SkinComplex.png?v=1768416149",
       "https://cdn.shopify.com/s/files/1/2074/9385/files/5_BENEFITS_SkinComplex.png?v=1768416149"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Wellness Essentials",
+    "categorySlug": "wellness-essentials",
     "tags": [],
     "rating": 0,
     "reviewCount": 0,
@@ -4719,28 +2709,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "9157010423992",
     "title": "Hair Complex - with Lustriva biotin complex",
     "slug": "hair-complex",
-    "sku": "TON-COL-0025",
+    "sku": "VAY-COL-0025",
     "description": "Vital Proteins Hair Complex is an unflavored powder that helps grow thicker, fuller hair in 12 weeks.** No need to take vitamin capsules to support hair growth, our powder nourishes from within. \n\n**T",
     "longDescription": "Vital Proteins Hair Complex is an unflavored powder that helps grow thicker, fuller hair in 12 weeks.** No need to take vitamin capsules to support hair growth, our powder nourishes from within. \n\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.",
     "price": 2999,
@@ -4751,8 +2730,8 @@ export const products: Product[] = [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_HairComplex.png?v=1768418537",
       "https://cdn.shopify.com/s/files/1/2074/9385/files/5_BENEFITS_HairComplex.png?v=1768418537"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Wellness Essentials",
+    "categorySlug": "wellness-essentials",
     "tags": [],
     "rating": 0,
     "reviewCount": 0,
@@ -4764,36 +2743,25 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7290335658168",
     "title": "Vital Proteins® Stainless Steel Scoop",
     "slug": "vital-proteins-stainless-steel-scoop",
-    "sku": "TON-COL-0026",
+    "sku": "VAY-COL-0026",
     "description": "Our stainless steel scoop is the equivalent to 1 tablespoon. For Vital Proteins products without a scoop, the recommended serving sizes will remain the same. We have simply changed the instructions on",
     "longDescription": "Our stainless steel scoop is the equivalent to 1 tablespoon. For Vital Proteins products without a scoop, the recommended serving sizes will remain the same. We have simply changed the instructions on the label, shifting from scoops to tablespoons. Exact instructions and measurements will be provided on each label for reference.",
     "price": 999,
     "images": [
       "https://cdn.shopify.com/s/files/1/2074/9385/files/VP_TBS_Spoon_cropped.png?v=1705614778"
     ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
+    "category": "Wellness Essentials",
+    "categorySlug": "wellness-essentials",
     "tags": [
       "Free Gift",
       "nocriteo",
@@ -4809,269 +2777,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "7159832248504",
-    "title": "Lemon Collagen Peptides",
-    "slug": "lemon-collagen-peptides",
-    "sku": "TON-COL-0027",
-    "description": "We squeezed a lot of benefits and flavor into our Vital Proteins® Lemon Collagen Peptides. You get the same grass-fed, pasture-raised collagen you know and love, but with an added boost of flavor to s",
-    "longDescription": "We squeezed a lot of benefits and flavor into our Vital Proteins® Lemon Collagen Peptides. You get the same grass-fed, pasture-raised collagen you know and love, but with an added boost of flavor to support hair, skin, nail, bone and joint health.**^",
-    "price": 2700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_Hero_Lemon-10oz.jpg?v=1784143066",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_Lemon-10oz.jpg?v=1784142540",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_Lemon-10oz.jpg?v=1784142540",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_NewLook_CPL10oz.jpg?v=1784142540",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_Lemon-10oz.jpg?v=1784142541"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "41669675417784",
-        "title": "11 oz",
-        "price": 2700,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "7090670928056",
-    "title": "Skin Hydration & Antioxidant Support - Unflavored",
-    "slug": "skin-hydration-antioxidant-support",
-    "sku": "TON-COL-0028",
-    "description": "Bioactive Collagen Complex Skin Hydration and Antioxidant Support** offers a clinically backed, comprehensive approach to skin health. Developed with a team of leading nutrition experts, this daily su",
-    "longDescription": "Bioactive Collagen Complex Skin Hydration and Antioxidant Support** offers a clinically backed, comprehensive approach to skin health. Developed with a team of leading nutrition experts, this daily supplement contains functional ingredients designed to support skin elasticity and hydration and to increase its resilience to environmental stressors.**\n \nRead the Product and Research Guide for Healthcare Professionals\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease",
-    "price": 5900,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_Skin_05.png?v=1771248533",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_HCP_Skin_05_Lifestyle.png?v=1771248533",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_HCP_Skin_05.png?v=1771248536",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_HCP_Skin_05.png?v=1771248533",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_SPF_HCP_Skin_05.png?v=1771248533"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "41271211065528",
-        "title": "6.5 oz",
-        "price": 5900,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "7090674139320",
-    "title": "Bone & Joint Support - Unflavored",
-    "slug": "bone-joint-support",
-    "sku": "TON-COL-0029",
-    "description": "Bioactive Collagen Complex Bone &amp;amp; Joint Support** optimizes joint functionality to support mobility and comfort.** It provides joints, bones and muscles with clinically demonstrated levels of ",
-    "longDescription": "Bioactive Collagen Complex Bone &amp;amp; Joint Support** optimizes joint functionality to support mobility and comfort.** It provides joints, bones and muscles with clinically demonstrated levels of collagen peptides, hyaluronic acid and an evidence-based blend of micronutrients.** This clinical formulation was developed as a complement to professional therapies for those who seek advanced support for muscles, tendons, ligaments, bones, tissue and joints.**\n \nRead the Product and Research Guide for Healthcare Professionals\n \n **These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
-    "price": 5900,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CP05_Paper.png?v=1771259404",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_HCP_Bone_Joints_15oz_Lifestyle.png?v=1771259404",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_Bone_Joints_15oz.png?v=1771259404",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_Bone_Joints_15oz.png?v=1771259404",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_SPF_Bone_Joints_15oz.png?v=1771259404"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "41271228072120",
-        "title": "12.9 oz",
-        "price": 5900,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "10674596550",
-    "title": "Vanilla Collagen Peptides",
-    "slug": "vanilla-collagen-peptides",
-    "sku": "TON-COL-0030",
-    "description": "A delicious crowd-pleaser. Boasting a blend of classic tasting notes, including a vanilla flavor boost, our Vanilla Collagen Peptides offers wellness benefits you’ll always crave.** Just stir into you",
-    "longDescription": "A delicious crowd-pleaser. Boasting a blend of classic tasting notes, including a vanilla flavor boost, our Vanilla Collagen Peptides offers wellness benefits you’ll always crave.** Just stir into your favorite beverages &amp; enjoy!",
-    "price": 2700,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_CPV10oz.jpg?v=1784137540",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_CPV10oz.jpg?v=1784137541",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_SPF_CPV10oz.jpg?v=1784137527",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_NewLook_CPV10oz.jpg?v=1784137541",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_Usage_CPV10oz.jpg?v=1784137539"
-    ],
-    "category": "Collagen Beauty",
-    "categorySlug": "collagen-beauty",
-    "tags": [
-      "Collagen",
-      "gluten free",
-      "Joints",
-      "probiotic",
-      "Skin Hair & Nails"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "43435219398",
-        "title": "11.5 oz",
-        "price": 2700,
-        "available": true
-      },
-      {
-        "id": "48665936593080",
-        "title": "23.2 oz",
-        "price": 4700,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Hydrolyzed Collagen Peptides",
-      "Hyaluronic Acid",
-      "Vitamin C",
-      "Biotin",
-      "Amino Acids"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Collagen": "10g",
-      "Type": "I & III",
-      "Source": "Bovine"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
-    "reviews": []
-  },
-  {
-    "id": "4672311820348",
-    "title": "Matcha Collagen",
-    "slug": "matcha-collagen-2",
-    "sku": "TON-ADP-0007",
-    "description": "Prop 65 Product Disclosure",
-    "longDescription": "Prop 65 Product Disclosure",
-    "price": 3500,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/1_HERO_MC10oz_d74b8ace-24b8-4eb1-a590-9ea80aa05fb7.jpg?v=1765307226",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/2_LIFESTYLE_MC10oz_db55b924-0760-455a-867f-073abe2ef7c1.jpg?v=1765307226",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/3_NewLook_MC10oz.jpg?v=1765307226",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/4_USAGE_MC10oz.jpg?v=1765307226",
-      "https://cdn.shopify.com/s/files/1/2074/9385/files/5_SPF_MC10oz.jpg?v=1765307226"
-    ],
-    "category": "Adaptogen Lattes",
-    "categorySlug": "adaptogen-lattes",
-    "tags": [
-      "matcha",
-      "matcha collagen",
-      "matcha powder"
-    ],
-    "rating": 0,
-    "reviewCount": 0,
-    "variants": [
-      {
-        "id": "32583213023292",
-        "title": "Original / Canister",
-        "price": 3500,
-        "available": true
-      }
-    ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7563929419870",
     "title": "Gut to Glow Support Ritual*",
     "slug": "gut-to-glow-support-ritual",
-    "sku": "TON-GUT-0004",
+    "sku": "VAY-GUT-0004",
     "description": "Our clinically-backed women’s multivitamin and wrinkle support, plus our 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiome.",
     "longDescription": "Our clinically-backed women’s multivitamin and wrinkle support, plus our 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiome.",
     "price": 14100,
@@ -5093,28 +2809,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7588175249502",
     "title": "Postpartum Nutrient & Breastfeeding Support Ritual*",
     "slug": "postpartum-breastfeeding-support-ritual",
-    "sku": "TON-GUT-0005",
+    "sku": "VAY-GUT-0005",
     "description": "Ritual’s Natalbiotic™ provides microbiome support‡ for mom and features probiotic HN001®  to support breast milk immune factors. Essential Postnatal supports mom’s nutrient needs postpartum and is for",
     "longDescription": "Ritual’s Natalbiotic™ provides microbiome support‡ for mom and features probiotic HN001®  to support breast milk immune factors. Essential Postnatal supports mom’s nutrient needs postpartum and is formulated with omega-3 DHA; Essential Postnatal and Natal Choline provide choline to support breast milk quality.*\n‡PreforPro® and probiotics HN019® and HN001® to help support gut microbiome, and UREX™ to support mom’s vaginal microbiome.*",
     "price": 12800,
@@ -5137,28 +2842,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7588186456158",
     "title": "Daily Health 50+ Support Ritual*",
     "slug": "daily-health-50-support-ritual",
-    "sku": "TON-GUT-0006",
+    "sku": "VAY-GUT-0006",
     "description": "The reimagined multivitamin for women post-menopause with key nutrients to support healthy aging from within, plus Synbiotic+ with 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiom",
     "longDescription": "The reimagined multivitamin for women post-menopause with key nutrients to support healthy aging from within, plus Synbiotic+ with 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiome.*",
     "price": 9300,
@@ -5181,28 +2875,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7588184784990",
     "title": "Daily Health 18+ Support Ritual*",
     "slug": "daily-health-18-support-ritual",
-    "sku": "TON-GUT-0007",
+    "sku": "VAY-GUT-0007",
     "description": "Our clinically backed multivitamin to help fill common nutrient intake gaps for women 18-49†, plus Synbiotic+ with 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiome.*†Based on a 1",
     "longDescription": "Our clinically backed multivitamin to help fill common nutrient intake gaps for women 18-49†, plus Synbiotic+ with 3-in-1 pre-, pro-, and postbiotic to support a balanced gut microbiome.*†Based on a 12 week double‐blind, randomized, placebo‐controlled clinical study that was carried out on 94 women ages 21 to 40 years old.",
     "price": 8700,
@@ -5225,28 +2908,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7588169121886",
     "title": "Pregnancy & Microbiome‡ Support Ritual*",
     "slug": "pregnancy-microbiome-support-ritual",
-    "sku": "TON-GUT-0008",
+    "sku": "VAY-GUT-0008",
     "description": "Ritual’s Essential Prenatal is clinically studied to support a healthy pregnancy†, plus Natal Choline with a clinically studied form of choline to support baby’s brain health when taken during pregnan",
     "longDescription": "Ritual’s Essential Prenatal is clinically studied to support a healthy pregnancy†, plus Natal Choline with a clinically studied form of choline to support baby’s brain health when taken during pregnancy, and Natalbiotic™ with biotics to help support baby’s immune health and mom’s gut and vaginal health.* ‡PreforPro® and probiotics HN019® and HN001® to help support gut microbiome, and UREX™ to support mom’s vaginal microbiome.* †Based on a 24-week, randomized, double-blind, controlled clinical trial on 62 second and third trimester pregnant women.",
     "price": 12800,
@@ -5269,30 +2941,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7482572079198",
     "title": "Natalbiotic™",
     "slug": "natalbiotic",
-    "sku": "TON-GUT-0009",
-    "description": "Biotics for mom &amp; baby, designed with OB/GYNs‡ for trying, pregnancy and postpartum, with clinically-studied biotics to support digestive health, vaginal health, and baby’s immune health.*",
-    "longDescription": "Biotics for mom &amp; baby, designed with OB/GYNs‡ for trying, pregnancy and postpartum, with clinically-studied biotics to support digestive health, vaginal health, and baby’s immune health.*",
+    "sku": "VAY-GUT-0009",
+    "description": "Biotics for mom & baby, designed with OB/GYNs‡ for trying, pregnancy and postpartum, with clinically-studied biotics to support digestive health, vaginal health, and baby’s immune health.*",
+    "longDescription": "Biotics for mom & baby, designed with OB/GYNs‡ for trying, pregnancy and postpartum, with clinically-studied biotics to support digestive health, vaginal health, and baby’s immune health.*",
     "price": 6818,
     "images": [
       "https://cdn.shopify.com/s/files/1/0626/8842/8126/files/PDP-NTLB-Carousel-01.jpg?v=1770263126",
@@ -5322,28 +2983,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7482572374110",
     "title": "Stress Relief",
     "slug": "stress-relief-bioseries",
-    "sku": "TON-ADP-0008",
+    "sku": "VAY-ADP-0008",
     "description": "The first-of-its-kind BioSeries™ technology, to support the body’s natural cortisol response, with an instant and extended release formulation for all day support.*†",
     "longDescription": "The first-of-its-kind BioSeries™ technology, to support the body’s natural cortisol response, with an instant and extended release formulation for all day support.*†",
     "price": 6136,
@@ -5375,28 +3025,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7482572669022",
     "title": "Synbiotic+",
     "slug": "synbiotic-plus-for-gut-health",
-    "sku": "TON-GUT-0010",
+    "sku": "VAY-GUT-0010",
     "description": "3-in-1 clinically-studied prebiotics, probiotics and postbiotic to support a balanced gut microbiome.*",
     "longDescription": "3-in-1 clinically-studied prebiotics, probiotics and postbiotic to support a balanced gut microbiome.*",
     "price": 6136,
@@ -5428,28 +3067,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8619988320439",
     "title": "Rest Refill Bag (30s)",
     "slug": "mud-wtr-rest-refill",
-    "sku": "TON-NRG-0004",
+    "sku": "VAY-NRG-0004",
     "description": "Rest Refill Bag (30s) — functional beverage.",
     "longDescription": "Rest Refill Bag (30s) — functional beverage.",
     "price": 4000,
@@ -5469,28 +3097,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8609623179447",
     "title": "Turmeric Refill Bag (30s)",
     "slug": "mud-wtr-turmeric-refill",
-    "sku": "TON-ADP-0009",
+    "sku": "VAY-ADP-0009",
     "description": "Turmeric Refill Bag (30s) — functional beverage.",
     "longDescription": "Turmeric Refill Bag (30s) — functional beverage.",
     "price": 4000,
@@ -5510,28 +3127,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8580916805815",
     "title": "Original Starter Kit (90 Serving)",
     "slug": "original-starter-kit-90-serving",
-    "sku": "TON-MSH-0014",
+    "sku": "VAY-MSH-0014",
     "description": "This functional mushroom coffee alternative is loaded with 100% organic cacao and nootropics that boosts energy, improves mental clarity and supports a healthy gut.",
     "longDescription": "This functional mushroom coffee alternative is loaded with 100% organic cacao and nootropics that boosts energy, improves mental clarity and supports a healthy gut.",
     "price": 14500,
@@ -5555,28 +3161,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8563636338871",
     "title": "Vanilla Chai (10 serving)",
     "slug": "vanilla-chai-10-serving-60g-bag",
-    "sku": "TON-NRG-0005",
+    "sku": "VAY-NRG-0005",
     "description": "Vanilla Chai (10 serving) — functional beverage.",
     "longDescription": "Vanilla Chai (10 serving) — functional beverage.",
     "price": 1325,
@@ -5596,28 +3191,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8563634864311",
     "title": "Coffee Mocha (10 serving)",
     "slug": "mocha-10-serving-60-g-bag",
-    "sku": "TON-NRG-0006",
+    "sku": "VAY-NRG-0006",
     "description": "Coffee Mocha (10 serving) — functional beverage.",
     "longDescription": "Coffee Mocha (10 serving) — functional beverage.",
     "price": 1325,
@@ -5637,28 +3221,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8560745578679",
     "title": "Coffee Refill Bag (30s)",
     "slug": "mud-wtr-coffee-refill",
-    "sku": "TON-NRG-0007",
+    "sku": "VAY-NRG-0007",
     "description": "Coffee Refill Bag (30s) — functional beverage.",
     "longDescription": "Coffee Refill Bag (30s) — functional beverage.",
     "price": 4000,
@@ -5678,28 +3251,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8532055851191",
     "title": "Strawberry Matcha Bag",
     "slug": "strawberry-matcha-bag",
-    "sku": "TON-ADP-0010",
+    "sku": "VAY-ADP-0010",
     "description": "Strawberry Matcha with benefits. Real strawberry powder, premium Japanese matcha, and 1,800mg of organic mushrooms — blended to support mental clarity, balanced natural energy, and gut health. Your ne",
     "longDescription": "Strawberry Matcha with benefits. Real strawberry powder, premium Japanese matcha, and 1,800mg of organic mushrooms — blended to support mental clarity, balanced natural energy, and gut health. Your new summer ritual, functional by design.",
     "price": 2000,
@@ -5723,28 +3285,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8532053721271",
     "title": "Strawberry Matcha Bundle",
     "slug": "strawberry-matcha",
-    "sku": "TON-ADP-0011",
+    "sku": "VAY-ADP-0011",
     "description": "Strawberry Matcha with benefits. Real strawberry powder, premium Japanese matcha, and 1,800mg of organic mushrooms — blended to support mental clarity, balanced natural energy, and gut health. Your ne",
     "longDescription": "Strawberry Matcha with benefits. Real strawberry powder, premium Japanese matcha, and 1,800mg of organic mushrooms — blended to support mental clarity, balanced natural energy, and gut health. Your new summer ritual, functional by design.",
     "price": 4000,
@@ -5768,28 +3319,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7890555338935",
     "title": "Original Latte Stick Packs (Wholesale)",
     "slug": "original-latte-stick-packs-wholesale",
-    "sku": "TON-NRG-0008",
+    "sku": "VAY-NRG-0008",
     "description": "“All-in-one” formula with the original MUD\\WTR flavor plus coconut creamer and sweetener for a convenient, perfect sip every time. With just a fraction of the caffeine found in coffee, MUD\\WTR support",
     "longDescription": "“All-in-one” formula with the original MUD\\WTR flavor plus coconut creamer and sweetener for a convenient, perfect sip every time. With just a fraction of the caffeine found in coffee, MUD\\WTR supports focus, energy and immunity with out the jitters.",
     "price": 1899,
@@ -5815,28 +3355,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7890555109559",
     "title": "Matcha Stick Packs (Wholesale)",
     "slug": "matcha-stick-packs-wholesale",
-    "sku": "TON-ADP-0012",
+    "sku": "VAY-ADP-0012",
     "description": "With just a fraction of caffeine found in coffee, our Matcha blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. Now",
     "longDescription": "With just a fraction of caffeine found in coffee, our Matcha blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. Now available in Stick Packs for a convenient way to maintain your routine while on-the-go.",
     "price": 1899,
@@ -5862,28 +3391,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7890553045175",
     "title": "Original Stick Packs (Wholesale)",
     "slug": "original-stick-packs",
-    "sku": "TON-NRG-0009",
+    "sku": "VAY-NRG-0009",
     "description": "With just a fraction of caffeine found in coffee, our Original blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. N",
     "longDescription": "With just a fraction of caffeine found in coffee, our Original blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. Now available in Stick Packs for a convenient way to maintain your routine while on-the-go.\nOne box contains 8 sticks. Case pack is 6 boxes for a total of 48 sticks.",
     "price": 1899,
@@ -5909,31 +3427,20 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7890555568311",
     "title": "Original Latte Stick Packs - 6 Pack",
     "slug": "original-latte-stick-packs-6-pack",
-    "sku": "TON-NRG-0010",
+    "sku": "VAY-NRG-0010",
     "description": "“All-in-one” formula with the original MUD\\WTR flavor plus coconut creamer and sweetener for a convenient, perfect sip every time. With just a fraction of the caffeine found in coffee, MUD\\WTR support",
     "longDescription": "“All-in-one” formula with the original MUD\\WTR flavor plus coconut creamer and sweetener for a convenient, perfect sip every time. With just a fraction of the caffeine found in coffee, MUD\\WTR supports focus, energy and immunity with out the jitters.",
-    "price": 6870,
+    "price": 7999,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/1.LatteStickPack_fb4cd3d6-4516-44e4-b2f7-7fbd2928c22e.jpg?v=1762202040",
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/2.LatteStickPack_2b03970e-826a-4a25-8f08-03c1ca7e6586.jpg?v=1731013392",
@@ -5952,35 +3459,24 @@ export const products: Product[] = [
       {
         "id": "43851354767543",
         "title": "One Size",
-        "price": 6870,
+        "price": 7999,
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7890554912951",
     "title": "Original Stick Packs - 6 Pack",
     "slug": "original-stick-packs-6-pack",
-    "sku": "TON-NRG-0011",
+    "sku": "VAY-NRG-0011",
     "description": "With just a fraction of caffeine found in coffee, our Original blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. N",
     "longDescription": "With just a fraction of caffeine found in coffee, our Original blend contains ayurvedic herbs and functional mushrooms to support focus, energy and immunity without the jitters, crash or poor sleep. Now available in Stick Packs for a convenient way to maintain your routine while on-the-go.",
-    "price": 6870,
+    "price": 7499,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/1.OriginalStickPack_b8788bea-0813-431d-b387-e78e7d88cd8c.jpg?v=1762202037",
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/2.OriginalStickPack_d22c1fb1-a2e5-448b-9d13-f790e84755ee.jpg?v=1731013151",
@@ -5999,32 +3495,21 @@ export const products: Product[] = [
       {
         "id": "43851335008439",
         "title": "One Size",
-        "price": 6870,
+        "price": 7499,
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556040229047",
     "title": "90 serving Coconut Sweetener B2B",
     "slug": "b2b-of-90-serving-sweetener",
-    "sku": "TON-MSH-0015",
+    "sku": "VAY-MSH-0015",
     "description": "This is the least bad sweetener money can buy: Two parts coconut sugar, one part lúcuma (pronounced loo-koo-ma). WTF is lúcuma? Only \"the Gold of the Incas.\" To accentuate its butterscotch and caramel",
     "longDescription": "This is the least bad sweetener money can buy: Two parts coconut sugar, one part lúcuma (pronounced loo-koo-ma). WTF is lúcuma? Only \"the Gold of the Incas.\" To accentuate its butterscotch and caramel undertones, we read it poetry. That's right, we read poetry to an antioxidant-rich fruit. Once it’s weak in the knees (stem) we mill it at low temperatures. Then, we introduce lúcuma to its new best friend: coconut sugar, a real sweetie pie. If you're looking to sweeten your mud, this is a match made in superfood heaven.\n\n90-servings of Coconut Sweetener.\nMatte white compostable bag.\nShipped in a recyclable box (plastic-free.)\n\nLike the environment? We do too! You can expect your sweetener to come in our new compostable bag.",
     "price": 3500,
@@ -6052,28 +3537,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556042064055",
     "title": "Evening ritual starter kit B2B",
     "slug": "b2b-of-evening-ritual-starter-kit",
-    "sku": "TON-ADP-0013",
+    "sku": "VAY-ADP-0013",
     "description": "With zero caffeine, this blend of rooibos tea, spices and adaptogens like reishi, valerian root, chamomile, and ashwagandha, will help you relax and unwind so you can have a peaceful night’s sleep wit",
     "longDescription": "With zero caffeine, this blend of rooibos tea, spices and adaptogens like reishi, valerian root, chamomile, and ashwagandha, will help you relax and unwind so you can have a peaceful night’s sleep without counting a single sheep.\nTaste: Relax into your evening with nutty rooibos, floral chamomile and chai spices, and then high-five your pillow the next day. Even more delicious as a latte. Our Coconut Creamer is made with coconut milk powder and MCT oil, it gives you a rich and creamy texture without the guilty finish.\nThis box gives you all the things recommended to start. Includes:\n\n30 servings of Rest\nFree USB rechargeable frother\nFree guidebook, sticker and samples",
     "price": 3800,
@@ -6101,28 +3575,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556041572535",
     "title": "Afternoon ritual starter kit B2B",
     "slug": "b2b-of-afternoon-ritual-starter-kit",
-    "sku": "TON-ADP-0014",
+    "sku": "VAY-ADP-0014",
     "description": "With zero caffeine, this blend of turmeric, chai spices and mushrooms gives you focus, natural energy, immune support and—most importantly—balance. It'll support you throughout the day, without messin",
     "longDescription": "With zero caffeine, this blend of turmeric, chai spices and mushrooms gives you focus, natural energy, immune support and—most importantly—balance. It'll support you throughout the day, without messin' with the night.\nTaste: Radiant turmeric pairs with warm rooibos chai in this bold and fiery blend that tastes like golden hour at sunset. Even more delicious as a latte. Our Coconut Creamer is made with coconut milk powder and MCT oil, it gives you a rich and creamy texture without the guilty finish.\nThis box gives you all the things recommended to start. Includes:\n\n30-serving tin of Turmeric.\nFree USB rechargeable frother.\nFree guidebook, sticker and samples",
     "price": 3800,
@@ -6150,28 +3613,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556042686647",
     "title": "Morning Matcha starter kit B2B",
     "slug": "b2b-of-morning-matcha-starter-kit",
-    "sku": "TON-ADP-0015",
+    "sku": "VAY-ADP-0015",
     "description": "With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine from matcha, you get energy, focus and immune support, without the jitters, crash or poor sleep. Now you can p",
     "longDescription": "With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine from matcha, you get energy, focus and immune support, without the jitters, crash or poor sleep. Now you can play checkers better or whatever.\nTaste: Earthy matcha meets subtly sweet and spicy chai in this blend that tastes like dancing barefoot in the grass.Even more delicious as a latte. Our Coconut Creamer is made with coconut milk powder and MCT oil, which gives you a rich and creamy texture without the guilty finish.\nThis box gives you all the things recommended to start. Includes:\n\n30 servings of Matcha.\nFree USB rechargeable frother.\nFree guidebook, sticker and samples.",
     "price": 3800,
@@ -6199,28 +3651,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556034887863",
     "title": "90 serving Rest B2B",
     "slug": "b2b-of-90-serving-rest",
-    "sku": "TON-ADP-0016",
+    "sku": "VAY-ADP-0016",
     "description": "We made a caffeine-free blend to promote a state of calm so you can get the kind of sleep that will make you wake up and high-five your pillow.\nSnag our 90-serving bulk bag and stock up while saving s",
     "longDescription": "We made a caffeine-free blend to promote a state of calm so you can get the kind of sleep that will make you wake up and high-five your pillow.\nSnag our 90-serving bulk bag and stock up while saving some cash.\n\n90-servings of Rest.\nMatte purple recyclable bag.\nShipped in a recyclable box (plastic-free.)",
     "price": 7500,
@@ -6245,28 +3686,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556037673143",
     "title": "90 serving Turmeric B2B",
     "slug": "b2b-of-90-serving-balance-turmeric",
-    "sku": "TON-ADP-0017",
+    "sku": "VAY-ADP-0017",
     "description": "With zero caffeine, our blend of turmeric, spices, mushrooms and mycelium gives you focus, immune support and, most importantly, balance. It'll support you throughout the day, without messin' with the",
     "longDescription": "With zero caffeine, our blend of turmeric, spices, mushrooms and mycelium gives you focus, immune support and, most importantly, balance. It'll support you throughout the day, without messin' with the night.",
     "price": 7500,
@@ -6291,30 +3721,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "6780187312311",
     "title": "30 Serving Coconut Sweetener Bag 12 Pack",
     "slug": "30-serving-sweetener-bag-12-pack",
-    "sku": "TON-MSH-0016",
-    "description": "MUD\\WTR Coconut Sweetener by the Case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Coconut Sweetener for $180.00\n- $15.00 a unit + free shipping",
-    "longDescription": "MUD\\WTR Coconut Sweetener by the Case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Coconut Sweetener for $180.00\n- $15.00 a unit + free shipping",
+    "sku": "VAY-MSH-0016",
+    "description": "MUD\\WTR Coconut Sweetener by the Case",
+    "longDescription": "MUD\\WTR Coconut Sweetener by the Case",
     "price": 18000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/Mudwt_sugar-8.5_1.jpg?v=1762198340"
@@ -6334,28 +3753,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556039344311",
     "title": "90 serving Matcha B2B",
     "slug": "b2b-of-90-serving-rise-matcha",
-    "sku": "TON-ADP-0018",
+    "sku": "VAY-ADP-0018",
     "description": "Our matcha blend is 100% organic, and made with spices and mushrooms. With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine, you get energy, focus and immune suppor",
     "longDescription": "Our matcha blend is 100% organic, and made with spices and mushrooms. With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine, you get energy, focus and immune support, without the jitters, crash or poor sleep.",
     "price": 7500,
@@ -6380,28 +3788,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556034298039",
     "title": "90 serving Coconut Creamer B2B",
     "slug": "b2b-of-90-serving-creamer",
-    "sku": "TON-MSH-0017",
+    "sku": "VAY-MSH-0017",
     "description": "MUD\\WTR's BFF is a coconut milk and MCT creamer, plant-based, vegan, gluten-free. With just a tablespoon in your mud, you get beneficial fats and a silky smooth finish. Think chai mocha: but super-pow",
     "longDescription": "MUD\\WTR's BFF is a coconut milk and MCT creamer, plant-based, vegan, gluten-free. With just a tablespoon in your mud, you get beneficial fats and a silky smooth finish. Think chai mocha: but super-powered. With our 90 serving bag, you can be generous to your mug and your mates. Spread the love.\nTrying to get more milk for your buck? Get our bulk creamer bag and you'll be in luck.\n\n90-servings of creamer.\nMatte white recyclable bag.\nShipped in a recyclable box (plastic-free.)",
     "price": 3500,
@@ -6431,28 +3828,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556041048247",
     "title": "90 serving Mushroom Boost B2B",
     "slug": "b2b-of-90-serving-mushroom-boost",
-    "sku": "TON-MSH-0018",
+    "sku": "VAY-MSH-0018",
     "description": "These mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nW",
     "longDescription": "These mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nWhat a trip.",
     "price": 3500,
@@ -6479,28 +3865,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556043997367",
     "title": "MUD Whip B2B",
     "slug": "b2b-of-mud-whip",
-    "sku": "TON-MSH-0019",
+    "sku": "VAY-MSH-0019",
     "description": "If a spoon could drink mud this would be the result. Meet the mud whip. A stainless steel frother equipped with state of the art technology that makes mixing your mud simple. It's USB rechargeable bec",
     "longDescription": "If a spoon could drink mud this would be the result. Meet the mud whip. A stainless steel frother equipped with state of the art technology that makes mixing your mud simple. It's USB rechargeable because disposable batteries suck and with the click of a button, this little whip will spin your mud right round like a record baby, right round round round.\n\n4,000 RPMs.\nUSB Rechargeable.\nComes with a travel case",
     "price": 1500,
@@ -6525,30 +3900,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "6648504549559",
     "title": "30 Serving Creamer Bag 12 Pack",
     "slug": "30-serving-creamer-tin-12-pack",
-    "sku": "TON-MSH-0020",
-    "description": "MUD\\WTR Coconut Creamer by the Case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of creamer, in our new compostable bags, for $180.00\n- $15.00 a unit + free shipping",
-    "longDescription": "MUD\\WTR Coconut Creamer by the Case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of creamer, in our new compostable bags, for $180.00\n- $15.00 a unit + free shipping",
+    "sku": "VAY-MSH-0020",
+    "description": "MUD\\WTR Coconut Creamer by the Case",
+    "longDescription": "MUD\\WTR Coconut Creamer by the Case",
     "price": 18000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/Mudwt_001_02_X1_0060_1_2.jpg?v=1762198274"
@@ -6568,28 +3932,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7528675049655",
     "title": "Matcha 12-Serving Bag - 6 Pack",
     "slug": "rise-matcha-12-serving-bag-6-pack",
-    "sku": "TON-ADP-0019",
+    "sku": "VAY-ADP-0019",
     "description": "At a low entry-level price point, these 12-serving bags of our Matcha blend are a great introduction for folks who are new to MUD\\WTR and looking to try it without breaking the bank. These bags are no",
     "longDescription": "At a low entry-level price point, these 12-serving bags of our Matcha blend are a great introduction for folks who are new to MUD\\WTR and looking to try it without breaking the bank. These bags are not available to consumers online, so grab a 6-pack for a unique in-store offering. MSRP $22. Available exclusively to wholesale customers.",
     "price": 7950,
@@ -6611,30 +3964,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7195815805111",
     "title": "30 serving Mushroom Boost - 12 pack",
     "slug": "30-serving-mushroom-boost-12-pack",
-    "sku": "TON-MSH-0021",
-    "description": "MUD\\WTR Mushroom Boost by the case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Mushroom Boost, in our new compostable bags, for $180.00\n- $15.00 a unit + free shipping in the c",
-    "longDescription": "MUD\\WTR Mushroom Boost by the case\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Mushroom Boost, in our new compostable bags, for $180.00\n- $15.00 a unit + free shipping in the continental US \nThese mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nWhat a trip.",
+    "sku": "VAY-MSH-0021",
+    "description": "MUD\\WTR Mushroom Boost by the case\nThese mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I ",
+    "longDescription": "MUD\\WTR Mushroom Boost by the case\nThese mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nWhat a trip.",
     "price": 18000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/boost_1_2be10439-e09b-4479-8dc1-d8d27dc852bc.jpg?v=1762199547",
@@ -6656,28 +3998,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556043309239",
     "title": "Morning ritual starter kit B2B",
     "slug": "b2b-of-morning-ritual-starter-kit",
-    "sku": "TON-ADP-0020",
+    "sku": "VAY-ADP-0020",
     "description": "With a fraction of the caffeine found in coffee, our Original blend gives you focus, energy and immunity without the jitters, crash or dependency. This drink fuels your morning ritual in a way that wo",
     "longDescription": "With a fraction of the caffeine found in coffee, our Original blend gives you focus, energy and immunity without the jitters, crash or dependency. This drink fuels your morning ritual in a way that would make Spartans smile and Buddha proud.\nTaste: Hints of cacao melt into earthy chai and tastes like your mug of hot cocoa met a chai latte and they had a baby. Even more delicious as a latte. Our Coconut Creamer is made with coconut milk powder and MCT oil, which gives you a rich and creamy texture without the guilty finish.\nThis box gives you all the things recommended to start. Includes:\n30 servings of OriginalFree USB rechargeable frotherFree guidebook, sticker, and samples",
     "price": 3800,
@@ -6706,28 +4037,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7528671510711",
     "title": "Original 12-Serving Bag - 6 Pack",
     "slug": "rise-cacao-12-serving-bag-6-pack",
-    "sku": "TON-ADP-0021",
+    "sku": "VAY-ADP-0021",
     "description": "At a low entry-level price point, these 12-serving bags of our OG blend are a great introduction for folks who are new to MUD\\WTR and looking to try it without breaking the bank. These bags are not av",
     "longDescription": "At a low entry-level price point, these 12-serving bags of our OG blend are a great introduction for folks who are new to MUD\\WTR and looking to try it without breaking the bank. These bags are not available to consumers online, so grab a 6-pack for a unique in-store offering. MSRP $22. Available exclusively to wholesale customers.",
     "price": 7950,
@@ -6749,28 +4069,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7249431789751",
     "title": "30 serving Turmeric - 12 pack",
     "slug": "30-serving-balance-turmeric-12-pack",
-    "sku": "TON-ADP-0022",
+    "sku": "VAY-ADP-0022",
     "description": "With zero caffeine, our blend of turmeric, spices, mushrooms and mycelium gives you focus, immune support and, most importantly, balance. It'll support you throughout the day, without messin' with the",
     "longDescription": "With zero caffeine, our blend of turmeric, spices, mushrooms and mycelium gives you focus, immune support and, most importantly, balance. It'll support you throughout the day, without messin' with the night.",
     "price": 36000,
@@ -6792,28 +4101,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7249430479031",
     "title": "30 serving Matcha - 12 pack",
     "slug": "30-serving-rise-matcha-12-pack",
-    "sku": "TON-ADP-0023",
+    "sku": "VAY-ADP-0023",
     "description": "Our matcha blend is 100% organic, and made with spices and mushrooms. With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine, you get energy, focus and immune suppor",
     "longDescription": "Our matcha blend is 100% organic, and made with spices and mushrooms. With just a fraction of the caffeine of coffee, as well as naturally occurring L-theanine, you get energy, focus and immune support, without the jitters, crash or poor sleep.",
     "price": 36000,
@@ -6835,30 +4133,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7074331099319",
     "title": "30 Serving Rest - 12 Pack",
     "slug": "30-serving-rest-tin-12-pack",
-    "sku": "TON-ADP-0024",
-    "description": "MUD\\WTR :rest blend by the case.\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Rest for $360.00\n- $30.00 a unit + free shipping \n- $1.00 per serving",
-    "longDescription": "MUD\\WTR :rest blend by the case.\nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of Rest for $360.00\n- $30.00 a unit + free shipping \n- $1.00 per serving",
+    "sku": "VAY-ADP-0024",
+    "description": "MUD\\WTR :rest blend by the case.",
+    "longDescription": "MUD\\WTR :rest blend by the case.",
     "price": 36000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/rest301_7eeaaa29-21ca-4df3-84f1-bc9d56100b67.jpg?v=1762198714"
@@ -6876,30 +4163,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "6648311775415",
     "title": "30 Serving Original - 12 Pack",
     "slug": "30-serving-mud-tin-12-pack",
-    "sku": "TON-ADP-0025",
-    "description": "MUD\\WTR by the Case \nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of our Original blend for $360.00\n- $30.00 a unit + free shipping \n- $1.00 per serving",
-    "longDescription": "MUD\\WTR by the Case \nAs a wholesale partner with MUD\\WTR you can purchase our 12 pack of our Original blend for $360.00\n- $30.00 a unit + free shipping \n- $1.00 per serving",
+    "sku": "VAY-ADP-0025",
+    "description": "MUD\\WTR by the Case",
+    "longDescription": "MUD\\WTR by the Case",
     "price": 36000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/30-tin-new_75a899ff-1ef2-4abf-84ce-b8479e18d1cc_1_1.png?v=1762198273"
@@ -6919,28 +4195,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7556036427959",
     "title": "90 serving Original B2B",
     "slug": "b2b-of-90-serving-rise",
-    "sku": "TON-MSH-0022",
+    "sku": "VAY-MSH-0022",
     "description": "MUD\\WTR is more than just a vessel for caffeine. With adaptogens like chaga, reishi, lion's mane and cordyceps blended with turmeric, masala chai, and cacao you get all the benefits that coffee promis",
     "longDescription": "MUD\\WTR is more than just a vessel for caffeine. With adaptogens like chaga, reishi, lion's mane and cordyceps blended with turmeric, masala chai, and cacao you get all the benefits that coffee promised and then some. With a fraction of the caffeine as a cup of coffee, you can double down on the benefits and sip a few a day without the guilt.\nSnag our 90-serving bulk bag and stock up while saving some cash.\n\n90-servings of Original.\nMatte black recyclable bag.\nShipped in a recyclable box (plastic-free.)",
     "price": 7500,
@@ -6967,28 +4232,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8535453728951",
     "title": "Matcha Refill Bag (30s)",
     "slug": "mud-wtr-matcha-refill",
-    "sku": "TON-ADP-0026",
+    "sku": "VAY-ADP-0026",
     "description": "Matcha Refill Bag (30s) — functional beverage.",
     "longDescription": "Matcha Refill Bag (30s) — functional beverage.",
     "price": 4000,
@@ -7008,28 +4262,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8535451599031",
     "title": "Original Refill Bag (30s)",
     "slug": "mud-wtr-original-refill",
-    "sku": "TON-NRG-0012",
+    "sku": "VAY-NRG-0012",
     "description": "Original Refill Bag (30s) — functional beverage.",
     "longDescription": "Original Refill Bag (30s) — functional beverage.",
     "price": 4000,
@@ -7049,28 +4292,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7904508739767",
     "title": "Original Stick Packs",
     "slug": "original-stick-packs-1",
-    "sku": "TON-MSH-0023",
+    "sku": "VAY-MSH-0023",
     "description": "Maintain your routine wherever you are. Take MUD\\WTR stick packs to the office, when you travel, camp, or enjoy after a yoga sesh. Simply mix with milk, water and sweeten to taste.",
     "longDescription": "Maintain your routine wherever you are. Take MUD\\WTR stick packs to the office, when you travel, camp, or enjoy after a yoga sesh. Simply mix with milk, water and sweeten to taste.",
     "price": 2000,
@@ -7096,31 +4328,20 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8290975514807",
     "title": "Coffee (30 Serving)",
     "slug": "coffee-30-serving",
-    "sku": "TON-MSH-0024",
+    "sku": "VAY-MSH-0024",
     "description": "Everything you love about coffee with none of the downsides. Arabica coffee stacked with l-theanine and mushrooms for energy without the jitters.",
     "longDescription": "Everything you love about coffee with none of the downsides. Arabica coffee stacked with l-theanine and mushrooms for energy without the jitters.",
-    "price": 5000,
+    "price": 7499,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Frame_9615.jpg?v=1775845872",
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Frame_9557.jpg?v=1775845872",
@@ -7137,35 +4358,24 @@ export const products: Product[] = [
       {
         "id": "45461585723575",
         "title": "One Size",
-        "price": 5000,
+        "price": 7499,
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8290975482039",
     "title": "Coffee Starter Kit",
     "slug": "coffee-starter-kit",
-    "sku": "TON-MSH-0025",
+    "sku": "VAY-MSH-0025",
     "description": "Everything you love about coffee with none of the downsides. Arabica coffee stacked with l-theanine and mushrooms for energy without the jitters.",
     "longDescription": "Everything you love about coffee with none of the downsides. Arabica coffee stacked with l-theanine and mushrooms for energy without the jitters.",
-    "price": 6000,
+    "price": 7999,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Frame11612.png?v=1781191332",
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Frame11613.png?v=1781191332",
@@ -7182,32 +4392,21 @@ export const products: Product[] = [
       {
         "id": "45461585690807",
         "title": "One Size",
-        "price": 6000,
+        "price": 7999,
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8240137339063",
     "title": "Nourish Chocolate & Vanilla Starter Kit",
     "slug": "nourish-chocolate-vanilla-starter-kit",
-    "sku": "TON-ADP-0027",
+    "sku": "VAY-ADP-0027",
     "description": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes ",
     "longDescription": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes like it shouldn’t be good for you—but is.",
     "price": 13600,
@@ -7228,7 +4427,7 @@ export const products: Product[] = [
         "id": "45273116180663",
         "title": "15 Servings",
         "price": 13600,
-        "available": false
+        "available": true
       },
       {
         "id": "45259726323895",
@@ -7243,28 +4442,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8243967099063",
     "title": "Nourish Chocolate & Vanilla",
     "slug": "nourish-chocolate-vanilla",
-    "sku": "TON-ADP-0028",
+    "sku": "VAY-ADP-0028",
     "description": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes ",
     "longDescription": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes like it shouldn’t be good for you—but is.",
     "price": 7000,
@@ -7285,7 +4473,7 @@ export const products: Product[] = [
         "id": "45272042340535",
         "title": "15 servings",
         "price": 7000,
-        "available": false
+        "available": true
       },
       {
         "id": "45272042373303",
@@ -7300,28 +4488,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8190879924407",
     "title": "MUD Shaker",
     "slug": "mud-shaker",
-    "sku": "TON-ADP-0029",
+    "sku": "VAY-ADP-0029",
     "description": "Meet the mud shaker. A 25oz stainless steel shaker equipped to keep your Nourish cool. Your new sidekick for smooth, clump-free shakes. \nHere’s how it works:\n\nDrop the whisk ball (yep, the springy one",
     "longDescription": "Meet the mud shaker. A 25oz stainless steel shaker equipped to keep your Nourish cool. Your new sidekick for smooth, clump-free shakes. \nHere’s how it works:\n\nDrop the whisk ball (yep, the springy one) into the main bottle.\nAdd your liquid and your Nourish powder.\nScrew the lid on tight—whisk ball still inside.\nShake it like you mean it. The whisk ball moves freely inside, breaking up clumps and blending everything into a smooth, sippable shake.\n\nNo tricky attachments. No mystery parts. Just a free-rolling whisk ball doing its thing to make every sip as good as the first.",
     "price": 2000,
@@ -7345,28 +4522,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8137526870199",
     "title": "Nourish Vanilla Starter Kit",
     "slug": "nourish-vanilla-protein-blend-starter-kit",
-    "sku": "TON-ADP-0030",
+    "sku": "VAY-ADP-0030",
     "description": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes ",
     "longDescription": "25g of vegan protein to support muscle growth and satiety, plus functional mushrooms, nootropics, and probiotics to promote clarity, calm, and digestion. A shake for the body and the mind that tastes like it shouldn’t be good for you—but is.",
     "price": 8000,
@@ -7407,28 +4573,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Ashwagandha Root",
-      "Rhodiola Rosea",
-      "Holy Basil",
-      "Coconut Milk Powder",
-      "Monk Fruit Extract"
-    ],
-    "specs": {
-      "Servings": "20",
-      "Adaptogens": "500mg",
-      "Caffeine": "0mg",
-      "Format": "Powder"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7848767062199",
     "title": "UNLEARN \\ RELEARN T-Shirt",
     "slug": "unlearn-relearn-t-shirt",
-    "sku": "TON-NRG-0013",
+    "sku": "VAY-NRG-0013",
     "description": "Support your local sunrise or sunset in the UNLEARN \\ RELEARN T-Shirt. Its low-impact, soft, and lightweight fabric is designed to stand the test of time. It won't shrink, fade, or wear out like conve",
     "longDescription": "Support your local sunrise or sunset in the UNLEARN \\ RELEARN T-Shirt. Its low-impact, soft, and lightweight fabric is designed to stand the test of time. It won't shrink, fade, or wear out like conventional fabrics, so you can make a sustainable fashion statement.\n\n• 100% combed and ring-spun cotton \n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 6000,
@@ -7474,28 +4629,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7342239547575",
     "title": "Organic Slash T-Shirt",
     "slug": "organic-t-shirt",
-    "sku": "TON-NRG-0014",
+    "sku": "VAY-NRG-0014",
     "description": "This organic t-shirt is crafted with utmost care from organic cotton that is grown without any synthetic fertilizers or pesticides. Its high-quality ringspun cotton yarns make the fabric soft and resi",
     "longDescription": "This organic t-shirt is crafted with utmost care from organic cotton that is grown without any synthetic fertilizers or pesticides. Its high-quality ringspun cotton yarns make the fabric soft and resilient. Invest in this t-shirt for clothing that is sure to last and has minimal environmental impact.  • 100% certified organic ring-spun cotton  This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions.",
     "price": 6000,
@@ -7545,28 +4689,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575069262007",
     "title": "Maximal Short Sleeve T-shirt",
     "slug": "maximal-short-sleeve-t-shirt-1",
-    "sku": "TON-NRG-0015",
+    "sku": "VAY-NRG-0015",
     "description": "This t-shirt is comfortable, soft, lightweight, and form-fitting. It's an ideal staple piece for any wardrobe!\r\n\r\n• 100% combed ring-spun cotton\r\n• Heather Grey is 90% cotton, 10% polyester\r\n• Fabric ",
     "longDescription": "This t-shirt is comfortable, soft, lightweight, and form-fitting. It's an ideal staple piece for any wardrobe!\r\n\r\n• 100% combed ring-spun cotton\r\n• Heather Grey is 90% cotton, 10% polyester\r\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\r\n• 32 singles\r\n• Pre-shrunk\r\n• Blank product sourced from Honduras, Nicaragua, Mexico, or Cambodia\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 3000,
@@ -7623,28 +4756,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575068672183",
     "title": "Maximal Unisex Long Sleeve Tee",
     "slug": "maximal-unisex-long-sleeve-tee",
-    "sku": "TON-NRG-0016",
+    "sku": "VAY-NRG-0016",
     "description": "Enrich your wardrobe with a versatile long sleeve tee. For a casual look, combine it with your favorite jeans, and layer it with a button-up shirt, a zip-up hoodie, or a snazzy jacket. Dress it up wit",
     "longDescription": "Enrich your wardrobe with a versatile long sleeve tee. For a casual look, combine it with your favorite jeans, and layer it with a button-up shirt, a zip-up hoodie, or a snazzy jacket. Dress it up with formal trousers or chinos to achieve a more professional look.\n\n• 100% airlume combed ring-spun cotton\n• Heather colors are 52% combed and ring-spun cotton, 48% polyester\n• Athletic Heather is 90% combed and ring-spun cotton, 10% polyester\n• Fabric weight: 4.2 oz./yd.² (142.4 g/m²)\n• 32 singles\n• Regular fit\n• Side-seamed construction\n• Crew neck\n• Cover-stitched collar\n• 2″ (5 cm) ribbed cuffs\n• Blank product sourced from Nicaragua, Honduras, or the US\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 4500,
@@ -7680,7 +4802,7 @@ export const products: Product[] = [
         "id": "42547268845751",
         "title": "L",
         "price": 4500,
-        "available": false
+        "available": true
       },
       {
         "id": "42547268878519",
@@ -7695,28 +4817,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575068475575",
     "title": "Mushroom Short Sleeve T-shirt",
     "slug": "mushroom-short-sleeve-t-shirt",
-    "sku": "TON-MSH-0026",
+    "sku": "VAY-MSH-0026",
     "description": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pr",
     "longDescription": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pre-shrunk\n• Blank product sourced from Honduras, Nicaragua, Mexico, or Cambodia\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 3000,
@@ -7772,28 +4883,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575068344503",
     "title": "Leary Short Sleeve T-shirt",
     "slug": "leary-short-sleeve-t-shirt",
-    "sku": "TON-NRG-0017",
+    "sku": "VAY-NRG-0017",
     "description": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pr",
     "longDescription": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pre-shrunk\n• Blank product sourced from Honduras, Nicaragua, Mexico, or Cambodia\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 3000,
@@ -7851,28 +4951,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575068246199",
     "title": "Logo Short Sleeve T-shirt",
     "slug": "logo-short-sleeve-t-shirt",
-    "sku": "TON-NRG-0018",
+    "sku": "VAY-NRG-0018",
     "description": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pr",
     "longDescription": "This t-shirt is comfortable, soft, lightweight, and form-fitting.\n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pre-shrunk\n• Blank product sourced from Honduras, Nicaragua, Mexico, or Cambodia\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 3000,
@@ -7928,28 +5017,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7575068180663",
     "title": "Logo T-shirt",
     "slug": "logo-t-shirt",
-    "sku": "TON-NRG-0019",
+    "sku": "VAY-NRG-0019",
     "description": "This t-shirt is comfortable, soft, lightweight, and form-fitting. \n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• P",
     "longDescription": "This t-shirt is comfortable, soft, lightweight, and form-fitting. \n\n• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Fabric weight: 4.3 oz/yd² (145.8 g/m²)\n• 32 singles\n• Pre-shrunk\n• Blank product sourced from Honduras, Nicaragua, Mexico, or Cambodia\n\nThis product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!",
     "price": 3000,
@@ -8005,28 +5083,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7573435318455",
     "title": "Short Sleeve T-shirt",
     "slug": "short-sleeve-t-shirt",
-    "sku": "TON-NRG-0020",
+    "sku": "VAY-NRG-0020",
     "description": "• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Pre-shrunk",
     "longDescription": "• 100% combed ring-spun cotton\n• Heather Grey is 90% cotton, 10% polyester\n• Pre-shrunk",
     "price": 6000,
@@ -8085,30 +5152,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7573113012407",
     "title": "Suport your local nerve system womens T",
     "slug": "suport-your-local-nerve-system-womens-t",
-    "sku": "TON-NRG-0021",
+    "sku": "VAY-NRG-0021",
     "description": "• 100% combed and ring-spun cotton\n• Athletic heather is 90% cotton, 10% polyester\n• Other heather colors are 52% cotton, 48% polyester\n• Relaxed fit\n• Pre-shrunk fabric\n• Side-seamed construction\n• C",
-    "longDescription": "• 100% combed and ring-spun cotton\n• Athletic heather is 90% cotton, 10% polyester\n• Other heather colors are 52% cotton, 48% polyester\n• Relaxed fit\n• Pre-shrunk fabric\n• Side-seamed construction\n• Crew neckSize guide\n\n \nSHIRT WIDTH (cm)\nSHIRT LENGTH (cm)\nUS SIZES\nEU SIZE\nUK SIZE\nSLEEVE LENGTH (cm)\n\n\nS\n47\n64.1\n6-8\n36-38\n10-12\n19.7\n\n\nM\n50.8\n66\n10-12\n40-42\n14-16\n21\n\n\nL\n55.9\n68\n14-16\n44-46\n18-20\n22.2\n\n\nXL\n61\n69.9\n18-20\n48-50\n22-24\n24.1\n\n\n2XL\n66\n71.8\n22-24\n52-54\n26-28\n26\n\n\n3XL\n71.1\n73.7\n26-28\n56-58\n30-32\n27.3",
+    "longDescription": "• 100% combed and ring-spun cotton\n• Athletic heather is 90% cotton, 10% polyester\n• Other heather colors are 52% cotton, 48% polyester\n• Relaxed fit\n• Pre-shrunk fabric\n• Side-seamed construction\n• Crew neckSize guide\n\n \nSHIRT WIDTH (cm)\nSHIRT LENGTH (cm)\nUS SIZES\nEU SIZE\nUK SIZE\nSLEEVE LENGTH (cm)\n\nS\n47\n64.1\n6-8\n36-38\n10-12\n19.7\n\nM\n50.8\n66\n10-12\n40-42\n14-16\n21\n\nL\n55.9\n68\n14-16\n44-46\n18-20\n22.2\n\nXL\n61\n69.9\n18-20\n48-50\n22-24\n24.1\n\n2XL\n66\n71.8\n22-24\n52-54\n26-28\n26\n\n3XL\n71.1\n73.7\n26-28\n56-58\n30-32\n27.3",
     "price": 5000,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/womens-relaxed-t-shirt-navy-front-660c7b4d45bc5.jpg?v=1762201381",
@@ -8157,30 +5213,19 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7342240858295",
     "title": "Bubble-free stickers",
     "slug": "bubble-free-stickers",
-    "sku": "TON-NRG-0022",
+    "sku": "VAY-NRG-0022",
     "description": "These stickers are printed on durable, high opacity adhesive vinyl which makes them perfect for regular use, as well as for covering other stickers or paint. The high-quality vinyl ensures there are n",
-    "longDescription": "These stickers are printed on durable, high opacity adhesive vinyl which makes them perfect for regular use, as well as for covering other stickers or paint. The high-quality vinyl ensures there are no bubbles when applying the stickers.\r\n\r\n•  High opacity film that’s impossible to see through\r\n•  Fast and easy bubble-free application\r\n•  Durable vinyl, perfect for indoor use\r\n•  95µ density\r\n\r\nDon't forget to clean the surface before applying the sticker.Size guide\n\n \nHEIGHT (inches)\nWIDTH (inches)\n\n\n4″×4″\n4 \n4",
+    "longDescription": "These stickers are printed on durable, high opacity adhesive vinyl which makes them perfect for regular use, as well as for covering other stickers or paint. The high-quality vinyl ensures there are no bubbles when applying the stickers.\r\n\r\n•  High opacity film that’s impossible to see through\r\n•  Fast and easy bubble-free application\r\n•  Durable vinyl, perfect for indoor use\r\n•  95µ density\r\n\r\nDon't forget to clean the surface before applying the sticker.Size guide\n\n \nHEIGHT (inches)\nWIDTH (inches)\n\n4″×4″\n4 \n4",
     "price": 500,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/kiss-cut-stickers-white-4x4-default-6491fa1fd1958.jpg?v=1759439300"
@@ -8198,28 +5243,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7342240465079",
     "title": "Ribbed knit beanie",
     "slug": "ribbed-knit-beanie",
-    "sku": "TON-NRG-0023",
+    "sku": "VAY-NRG-0023",
     "description": "The ribbed knit beanie is an excellent choice; it is fashionable, comfortable, and suitable for various types of clothing and head shapes.  • 50% recycled polyester and 50% acrylic  This product is ma",
     "longDescription": "The ribbed knit beanie is an excellent choice; it is fashionable, comfortable, and suitable for various types of clothing and head shapes.  • 50% recycled polyester and 50% acrylic  This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions.",
     "price": 4000,
@@ -8244,28 +5278,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7342240170167",
     "title": "Premium eco hoodie",
     "slug": "premium-eco-hoodie",
-    "sku": "TON-NRG-0024",
+    "sku": "VAY-NRG-0024",
     "description": "Boasting a comfortable fit, a pocket pouch, and a double-layered hood, the Premium eco hoodie is designed with organic and recycled materials, making it a must-have streetwear piece that can be easily",
     "longDescription": "Boasting a comfortable fit, a pocket pouch, and a double-layered hood, the Premium eco hoodie is designed with organic and recycled materials, making it a must-have streetwear piece that can be easily customized.  • 85% organic cotton, 15% recycled polyester • Ribbing: 97% organic cotton, 3% elastane This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions.",
     "price": 8000,
@@ -8286,7 +5309,7 @@ export const products: Product[] = [
         "id": "41849884246199",
         "title": "XS",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884278967",
@@ -8298,19 +5321,19 @@ export const products: Product[] = [
         "id": "41849884311735",
         "title": "M",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884344503",
         "title": "L",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884377271",
         "title": "XL",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884410039",
@@ -8322,13 +5345,13 @@ export const products: Product[] = [
         "id": "41849884442807",
         "title": "3XL",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884475575",
         "title": "4XL",
         "price": 8000,
-        "available": false
+        "available": true
       },
       {
         "id": "41849884508343",
@@ -8337,28 +5360,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7336283898039",
     "title": "UNLEARN \\ RELEARN MUG",
     "slug": "black-glossy-mug",
-    "sku": "TON-NRG-0025",
+    "sku": "VAY-NRG-0025",
     "description": "Turn your morning coffee into a meaningful journey with this mug. Featuring art that captures our love of nature and pursuit of knowledge, this unique mug will inspire curiosity and introspection with",
     "longDescription": "Turn your morning coffee into a meaningful journey with this mug. Featuring art that captures our love of nature and pursuit of knowledge, this unique mug will inspire curiosity and introspection with every sip.\n • Ceramic • 15oz mug • Glossy finish • Microwave and dishwasher safe",
     "price": 2500,
@@ -8383,28 +5395,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7336281735351",
     "title": "UNLEARN \\ RELEARN Spiral Notebook",
     "slug": "unlearn-relearn-spiral-notebook",
-    "sku": "TON-NRG-0026",
+    "sku": "VAY-NRG-0026",
     "description": "Protect your inner and outer worlds by journaling in the UNLEARN \\ RELEARN notebook.",
     "longDescription": "Protect your inner and outer worlds by journaling in the UNLEARN \\ RELEARN notebook.",
     "price": 2200,
@@ -8424,28 +5425,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7336280752311",
     "title": "UNLEARN \\ RELEARN Vintage Cotton Cap",
     "slug": "unlearn-relearn-vintage-cotton-cap",
-    "sku": "TON-NRG-0027",
+    "sku": "VAY-NRG-0027",
     "description": "Dad hats aren't just for dads. Get this low profile cap with our UNLEARN \\ RELEARN icon embroidered on the front in small all-white thread. A classic look with a modern twist — perfect for any occasio",
     "longDescription": "Dad hats aren't just for dads. Get this low profile cap with our UNLEARN \\ RELEARN icon embroidered on the front in small all-white thread. A classic look with a modern twist — perfect for any occasion. You'll be sure to make a statement wherever you go.",
     "price": 3800,
@@ -8470,28 +5460,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7313769201847",
     "title": ":rise Matcha Latte Bundle",
     "slug": "rise-matcha-latte-bundle",
-    "sku": "TON-MSH-0027",
+    "sku": "VAY-MSH-0027",
     "description": "100% organic blend of matcha (premium finely ground green tea leaves), turmeric, spices, lion's mane, chaga, reishi, and cordyceps, specifically designed to promote energy, focus, and immune support w",
     "longDescription": "100% organic blend of matcha (premium finely ground green tea leaves), turmeric, spices, lion's mane, chaga, reishi, and cordyceps, specifically designed to promote energy, focus, and immune support without the jitters and crash of traditional coffee.\nFun fact: 80% of customers prefer to drink MUD\\WTR as a latte. Their secret? :creamer. Get started with our Matcha Starter Kit + :creamer.",
     "price": 8500,
@@ -8513,28 +5492,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7313769169079",
     "title": ":rise Cacao Latte Bundle",
     "slug": "rise-cacao-latte-bundle",
-    "sku": "TON-MSH-0028",
+    "sku": "VAY-MSH-0028",
     "description": "Our O.G. blend is a 100% organic combination of cacao, masala chai, turmeric, lion’s mane, chaga, reishi, and cordyceps designed to promote energy, focus, and immune support without the jitters and cr",
     "longDescription": "Our O.G. blend is a 100% organic combination of cacao, masala chai, turmeric, lion’s mane, chaga, reishi, and cordyceps designed to promote energy, focus, and immune support without the jitters and crash of traditional coffee.\nFun fact: 80% of customers prefer to drink MUD\\WTR as a latte. Their secret? :creamer. Get started with our OG Morning starter kit + :creamer.",
     "price": 8500,
@@ -8557,28 +5525,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7313732141239",
     "title": ":balance Turmeric Latte Bundle",
     "slug": "balance-turmeric-latte-bundle",
-    "sku": "TON-MSH-0029",
+    "sku": "VAY-MSH-0029",
     "description": "Our version of golden milk is a 100% organic blend of turmeric, rooibos masala chai, baobab, lion’s mane, chaga, reishi, and cordyceps designed to promote energy, focus, and immune support without the",
     "longDescription": "Our version of golden milk is a 100% organic blend of turmeric, rooibos masala chai, baobab, lion’s mane, chaga, reishi, and cordyceps designed to promote energy, focus, and immune support without the jitters and crash of traditional coffee.\nFun fact: 80% of customers prefer to drink MUD\\WTR as a latte. Their secret? :creamer. Get started with our :balance Turmeric Starter Kit + :creamer.",
     "price": 8500,
@@ -8600,28 +5557,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7299576758455",
     "title": "Original Latte Starter Kit",
     "slug": "rise-cacao-latte-kit",
-    "sku": "TON-NRG-0028",
+    "sku": "VAY-NRG-0028",
     "description": "With a fraction of the caffeine found in coffee, :rise Cacao gives you focus, energy and immunity without the jitters, crash or dependency. This drink fuels your morning ritual in a way that would mak",
     "longDescription": "With a fraction of the caffeine found in coffee, :rise Cacao gives you focus, energy and immunity without the jitters, crash or dependency. This drink fuels your morning ritual in a way that would make Spartans smile and Buddha proud.\nTaste: Hints of cacao melt into earthy chai and tastes like your mug of hot cocoa met a chai latte and they had a baby. Even more delicious as a latte. Our :creamer is made with coconut milk powder and MCT oil, which gives you a rich and creamy texture without the guilty finish.\nThis box gives you all the things recommended to start. Includes:\n30 servings of :rise Cacao + 30 servings of :creamer Free USB rechargeable frotherFree Sample and Sticker",
     "price": 7650,
@@ -8647,31 +5593,20 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7153111367863",
     "title": "Mushroom Boost (90 serving)",
     "slug": "90-serving-mushroom-boost",
-    "sku": "TON-MSH-0030",
+    "sku": "VAY-MSH-0030",
     "description": "These mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nW",
     "longDescription": "These mushrooms won't make you trip, but they will support your immunity, energy and mental sharpness, causing you to say stuff like, \"Everyone chill the f*ck out—I got this,\" a little more often. \n\nWhat a trip.",
-    "price": 5000,
+    "price": 7999,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Mushroom_Boost_Image_01.jpg?v=1774473467",
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/files/Mushroom_Boost_Image_02.jpg?v=1774473467",
@@ -8693,34 +5628,23 @@ export const products: Product[] = [
       {
         "id": "41259553554615",
         "title": "One Size",
-        "price": 5000,
+        "price": 7999,
         "available": true
       }
     ],
-    "materials": [
-      "Lion's Mane Extract",
-      "Chaga Extract",
-      "Reishi Extract",
-      "Cordyceps Extract",
-      "Cacao Powder"
-    ],
-    "specs": {
-      "Servings": "30",
-      "Extract": "1000mg",
-      "Caffeine": "50mg",
-      "Format": "Instant"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7148657508535",
     "title": "30 serving :sweetener & :creamer Bundle",
     "slug": "30-serving-sweetener-creamer-bundle",
-    "sku": "TON-NRG-0029",
-    "description": "If there's one thing we know, it's that life is better in pairs. This was true on Noah's Ark and it's true of our :creamer and :sweetener bundle. It's also true of socks, but look, that's not the poin",
-    "longDescription": "If there's one thing we know, it's that life is better in pairs. This was true on Noah's Ark and it's true of our :creamer and :sweetener bundle. It's also true of socks, but look, that's not the point. The point is that bundling saves you cash and cuts down on shipping and fossil fuels.\n\nOur :creamer is made from coconut milk and MCT oil. It's vegan, sugar-free and gluten-free.\n\nAnd our :sweetener? Thought you'd never ask. Two parts coconut sugar, one part lucuma. With butterscotch and caramel undertones, it's here to bring a little more bliss to your morning ritual. \n\nAh, there's my sock!",
+    "sku": "VAY-NRG-0029",
+    "description": "Our :creamer is made from coconut milk and MCT oil. It's vegan, sugar-free and gluten-free.\n\nAnd our :sweetener? Thought you'd never ask. Two parts coconut sugar, one part lucuma. With butterscotch an",
+    "longDescription": "Our :creamer is made from coconut milk and MCT oil. It's vegan, sugar-free and gluten-free.\n\nAnd our :sweetener? Thought you'd never ask. Two parts coconut sugar, one part lucuma. With butterscotch and caramel undertones, it's here to bring a little more bliss to your morning ritual. \n\nAh, there's my sock!",
     "price": 4200,
     "images": [
       "https://cdn.shopify.com/s/files/1/0137/9434/5014/products/creamer30_sweetener30.png?v=1762199243"
@@ -8738,28 +5662,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7135156240567",
     "title": "30 serving :rise - 3 months prepaid",
     "slug": "30-serving-rise-3-months-prepaid",
-    "sku": "TON-NRG-0030",
+    "sku": "VAY-NRG-0030",
     "description": "Whether you were sick of the jitters from the office Keurig or g-ma’s Celestial Seasonings wasn’t quite cutting it, mud gives you the energy and focus in a manner that is jusssst right. With 1/7th the",
     "longDescription": "Whether you were sick of the jitters from the office Keurig or g-ma’s Celestial Seasonings wasn’t quite cutting it, mud gives you the energy and focus in a manner that is jusssst right. With 1/7th the caffeine of coffee mud leans on ayurvedic herbs, adaptogens, and cacao to give you natural energy, focus, and immune support without having to worry about jitters or sleeping at night.\nThis is for a 30-serving tin shipped once a month for 3 months.\n\n30-serving tin of mud.\nMatte black reusable and recyclable tin.\nShipped in a recyclable box (plastic-free.)\n$1.33-$1.66 per serving.",
     "price": 15000,
@@ -8781,31 +5694,20 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Green Tea Caffeine",
-      "L-Theanine",
-      "Guayusa Extract",
-      "B Vitamins",
-      "Electrolytes"
-    ],
-    "specs": {
-      "Servings": "25",
-      "Caffeine": "150mg",
-      "L-Theanine": "200mg",
-      "Sugar": "0g"
-    },
-    "shippingInfo": "Ships within 1-2 business days. Free shipping on orders over $75.",
-    "returnsInfo": "7-day return window. See our Returns Policy for details.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8605184753820",
     "title": "Ginger-Lemon Kombucha in Cans (24 pack)",
     "slug": "ginger-lemon-kombucha-in-cans-24-pack",
-    "sku": "TON-GUT-0011",
+    "sku": "VAY-GUT-0011",
     "description": "Go big on Ginger-Lemon. This 24-pack lets you stock up, save, and keep that spicy-refreshing kombucha ready for every on-the-go moment. Order contains 24 cans of Ginger-Lemon Kombucha.",
     "longDescription": "Go big on Ginger-Lemon. This 24-pack lets you stock up, save, and keep that spicy-refreshing kombucha ready for every on-the-go moment. Order contains 24 cans of Ginger-Lemon Kombucha.",
-    "price": 6995,
+    "price": 7499,
     "images": [
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/files/HAK_Website_PDP_11-5oz24pk_GL_2025-1201_02_24pkTrays_2000x2000_5616724f-03ea-43ed-84f8-37a5cfca3984.png?v=1765966068",
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/files/HAK_Website_PDP_11-5oz_GL_01_Front_2000x2000_26870fec-e0a6-413d-94fb-80fb6cea1eaa.png?v=1765966068",
@@ -8825,32 +5727,21 @@ export const products: Product[] = [
       {
         "id": "45499018084508",
         "title": "24 Pack",
-        "price": 6995,
+        "price": 7499,
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8810698440860",
     "title": "Raspberry Lime",
     "slug": "kombucha-raspberry-lime",
-    "sku": "TON-GUT-0012",
+    "sku": "VAY-GUT-0012",
     "description": "Where tangy raspberry meets a pop of lime in a sun-kissed fusion. This seasonal sip is vibrant, craveable, and made for mentally checking out. Each case contains twelve 16 oz. bottles.",
     "longDescription": "Where tangy raspberry meets a pop of lime in a sun-kissed fusion. This seasonal sip is vibrant, craveable, and made for mentally checking out. Each case contains twelve 16 oz. bottles.",
     "price": 4995,
@@ -8876,28 +5767,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8796056354972",
     "title": "Sweet Heat Variety Pack",
     "slug": "kombucha-sweet-heat-variety-pack",
-    "sku": "TON-GUT-0013",
+    "sku": "VAY-GUT-0013",
     "description": "A little sweet, a little heat. Three bold flavors bundled into one refreshing pack: limited edition Strawberry Mango Chili, Guava Dragon Fruit and Cayenne Cleanse. Each 12-pack contains four 16 oz bot",
     "longDescription": "A little sweet, a little heat. Three bold flavors bundled into one refreshing pack: limited edition Strawberry Mango Chili, Guava Dragon Fruit and Cayenne Cleanse. Each 12-pack contains four 16 oz bottles of each flavor.",
     "price": 4995,
@@ -8924,28 +5804,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8361338470556",
     "title": "Pink Lady Apple® in Cans x LA Dodgers",
     "slug": "kombucha-pink-lady-apple-cans-dodgers",
-    "sku": "TON-GUT-0014",
+    "sku": "VAY-GUT-0014",
     "description": "Hit a home run for your gut with our OG Kombucha flavor—now in a limited edition LA Dodgers can! Our beloved Pink Lady Apple flavor is ready to fuel your gut AND your next adventure. Order contains 12",
     "longDescription": "Hit a home run for your gut with our OG Kombucha flavor—now in a limited edition LA Dodgers can! Our beloved Pink Lady Apple flavor is ready to fuel your gut AND your next adventure. Order contains 12 cans of Pink Lady Apple Kombucha.",
     "price": 3995,
@@ -8973,28 +5842,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8796056223900",
     "title": "Strawberry Mango Chili",
     "slug": "kombucha-strawberry-mango-chili",
-    "sku": "TON-GUT-0015",
+    "sku": "VAY-GUT-0015",
     "description": "Juicy strawberry meets sun-ripened mango and a dash of chili for a flavor that's as bold as it is balanced. This bubbly dancer tangoes between sweet and heat. Each case contains twelve 16 oz. bottles.",
     "longDescription": "Juicy strawberry meets sun-ripened mango and a dash of chili for a flavor that's as bold as it is balanced. This bubbly dancer tangoes between sweet and heat. Each case contains twelve 16 oz. bottles.",
     "price": 4995,
@@ -9021,31 +5879,20 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8605183508636",
     "title": "Pink Lady Apple® in Cans (24pack)",
     "slug": "kombucha-pink-lady-apple-cans-24-pack",
-    "sku": "TON-GUT-0016",
+    "sku": "VAY-GUT-0016",
     "description": "Love Pink Lady Apple? Stock up and save with this 24-pack of crisp, refreshing kombucha - perfect for a full fridge and all your on-the-go adventures. Order contains 24 cans of Pink Lady Apple Kombuch",
     "longDescription": "Love Pink Lady Apple? Stock up and save with this 24-pack of crisp, refreshing kombucha - perfect for a full fridge and all your on-the-go adventures. Order contains 24 cans of Pink Lady Apple Kombucha.",
-    "price": 6995,
+    "price": 7799,
     "images": [
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/files/HAK_Website_PDP_11-5oz24pk_PLA_2025-1201_02_24pkTrays_2000x2000_6b8addf2-f3bb-42f1-88ee-b00badcf8ae9.png?v=1765970112",
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/files/HAK_Website_PDP_11-5oz24pk_PLA_2025-1201_01_24pk_2000x2000_d0288393-d3f1-4501-91cc-abd1545cbcf8.png?v=1765970096",
@@ -9064,35 +5911,24 @@ export const products: Product[] = [
       {
         "id": "45499014774940",
         "title": "24 Pack",
-        "price": 6995,
+        "price": 7799,
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8605186424988",
     "title": "Bubbly Besties Variety Pack in Cans (24 pack)",
     "slug": "bubbly-besties-variety-pack-in-cans-24-pack",
-    "sku": "TON-GUT-0017",
+    "sku": "VAY-GUT-0017",
     "description": "Double the flavor, double the stash. Stock up and save on Passion Fruit-Tangerine and Pomegranate Blueberry in one convenient 24-pack, ready for home or on-the-go. Order contains 12 cans of each flavo",
     "longDescription": "Double the flavor, double the stash. Stock up and save on Passion Fruit-Tangerine and Pomegranate Blueberry in one convenient 24-pack, ready for home or on-the-go. Order contains 12 cans of each flavor.",
-    "price": 6995,
+    "price": 7999,
     "images": [
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/files/HAK_Website_PDP_11-5ozVAR24pk_BubblyBesties_PFT-PB_2025-1201_03-24pkTrays_2000x2000_a01e1e84-5c19-4426-92de-1cc34eaf931b.png?v=1773831113",
       "https://cdn.shopify.com/s/files/1/0016/5360/4407/products/HAK_AmazonCarousel_11-5oz-VAR3-PFT-POM_8-Left_1x_ee9410e6-3ceb-4e04-950e-8db95ef01a40.jpg?v=1773831113",
@@ -9112,32 +5948,21 @@ export const products: Product[] = [
       {
         "id": "45499022737564",
         "title": "24 Pack",
-        "price": 6995,
+        "price": 7999,
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8469883551900",
     "title": "Classic Cola SunSip",
     "slug": "sunsip-12-pack-classic-cola",
-    "sku": "TON-GUT-0018",
+    "sku": "VAY-GUT-0018",
     "description": "Deliciously fizzy and effortlessly iconic, our take on Classic Cola delivers the nostalgia you crave in every sip.",
     "longDescription": "Deliciously fizzy and effortlessly iconic, our take on Classic Cola delivers the nostalgia you crave in every sip.",
     "price": 3395,
@@ -9165,28 +5990,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "5315278373020",
     "title": "Hello, Paradise Variety Pack",
     "slug": "kombucha-paradise-variety-pack",
-    "sku": "TON-GUT-0019",
+    "sku": "VAY-GUT-0019",
     "description": "Passionfruit-Tangerine, Tropical Pineapple and Pomegranate Blueberry kombucha, 12-pack contains four 16 oz. bottles of each flavor.",
     "longDescription": "Passionfruit-Tangerine, Tropical Pineapple and Pomegranate Blueberry kombucha, 12-pack contains four 16 oz. bottles of each flavor.",
     "price": 4995,
@@ -9218,28 +6032,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7166604050588",
     "title": "Guava Dragon Fruit",
     "slug": "kombucha-guava-dragon-fruit",
-    "sku": "TON-GUT-0020",
+    "sku": "VAY-GUT-0020",
     "description": "Blushing pink and white guava find balance with sun-splashed dragon fruit in this fizzy, effervescent favorite.",
     "longDescription": "Blushing pink and white guava find balance with sun-splashed dragon fruit in this fizzy, effervescent favorite.",
     "price": 4995,
@@ -9268,28 +6071,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7738450542748",
     "title": "Grape - SunSip",
     "slug": "sunsip-12-pack-grape",
-    "sku": "TON-GUT-0021",
+    "sku": "VAY-GUT-0021",
     "description": "Big flavor, juicy bubbles, and a better-for-you twist on a childhood favorite — consider this your Grape escape.",
     "longDescription": "Big flavor, juicy bubbles, and a better-for-you twist on a childhood favorite — consider this your Grape escape.",
     "price": 3395,
@@ -9315,28 +6107,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8074295771292",
     "title": "Peach - SunSip",
     "slug": "sunsip-12-pack-peach",
-    "sku": "TON-GUT-0022",
+    "sku": "VAY-GUT-0022",
     "description": "Bursting with ripe, juicy goodness, this take on Peach soda is a sweet celebration of summer in every sip!",
     "longDescription": "Bursting with ripe, juicy goodness, this take on Peach soda is a sweet celebration of summer in every sip!",
     "price": 3395,
@@ -9364,28 +6145,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7775312248988",
     "title": "Tropical Variety Pack",
     "slug": "kombucha-tropical-variety-pack",
-    "sku": "TON-GUT-0023",
+    "sku": "VAY-GUT-0023",
     "description": "Transport your tastebuds to the tropics with this deliciously flavorful variety pack. Featuring Mango Lemonade, Guava Dragon Fruit and Tropical Pineapple. Each 12-pack case contains four 16 oz. bottle",
     "longDescription": "Transport your tastebuds to the tropics with this deliciously flavorful variety pack. Featuring Mango Lemonade, Guava Dragon Fruit and Tropical Pineapple. Each 12-pack case contains four 16 oz. bottles of each flavor.",
     "price": 4995,
@@ -9413,28 +6183,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7775307268252",
     "title": "Mango Lemonade",
     "slug": "kombucha-mango-lemonade",
-    "sku": "TON-GUT-0024",
+    "sku": "VAY-GUT-0024",
     "description": "Mango Lemonade is a deliciously bubbly treat - with living probiotics and organic acids to refresh your body and mind, like a well-earned vacation. Each case contains twelve 16 oz bottles.",
     "longDescription": "Mango Lemonade is a deliciously bubbly treat - with living probiotics and organic acids to refresh your body and mind, like a well-earned vacation. Each case contains twelve 16 oz bottles.",
     "price": 4995,
@@ -9460,28 +6219,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "8200153301148",
     "title": "Classic Soda Variety Pack",
     "slug": "sunsip-classic-soda-variety-pack",
-    "sku": "TON-GUT-0025",
+    "sku": "VAY-GUT-0025",
     "description": "Features three classic soda flavors of SunSip. Each 12- pack contains 4 cans each of Cherry Cola, Root Beer and Dr. Bubbles (previously Lemon Lime). Please note: You may receive our current or updated",
     "longDescription": "Features three classic soda flavors of SunSip. Each 12- pack contains 4 cans each of Cherry Cola, Root Beer and Dr. Bubbles (previously Lemon Lime). Please note: You may receive our current or updated flavor variety as we transition to the new pack.",
     "price": 3395,
@@ -9508,28 +6256,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7738450772124",
     "title": "Fruity Soda Variety Pack",
     "slug": "sunsip-fruity-soda-variety-pack",
-    "sku": "TON-GUT-0026",
+    "sku": "VAY-GUT-0026",
     "description": "Features three fruity SunSip soda flavors perfect to keep summer alive all year long! Each 12-pack contains 4 cans each of Raspberry Lemonade, Grape, and Peach.",
     "longDescription": "Features three fruity SunSip soda flavors perfect to keep summer alive all year long! Each 12-pack contains 4 cans each of Raspberry Lemonade, Grape, and Peach.",
     "price": 3395,
@@ -9558,28 +6295,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7101086892188",
     "title": "Local Recycling Deposit - $0.1 per bottle",
     "slug": "bottle-deposit-0-05-per-bottle",
-    "sku": "TON-GUT-0027",
+    "sku": "VAY-GUT-0027",
     "description": "Local Recycling Deposit - $0.1 per bottle.",
     "longDescription": "Local Recycling Deposit - $0.1 per bottle.",
     "price": 10,
@@ -9603,28 +6329,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7082930438300",
     "title": "Local Recycling Deposit",
     "slug": "bottle-deposit",
-    "sku": "TON-GUT-0028",
+    "sku": "VAY-GUT-0028",
     "description": "California",
     "longDescription": "California",
     "price": 5,
@@ -9648,28 +6363,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7738449887388",
     "title": "Raspberry Lemonade - SunSip",
     "slug": "sunsip-12-pack-raspberry-lemonade",
-    "sku": "TON-GUT-0029",
+    "sku": "VAY-GUT-0029",
     "description": "Sweet raspberry and tangy lemonade team up for a thirst-quenching, utterly refreshing take on soda.",
     "longDescription": "Sweet raspberry and tangy lemonade team up for a thirst-quenching, utterly refreshing take on soda.",
     "price": 3395,
@@ -9696,28 +6400,17 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   },
   {
     "id": "7738450477212",
     "title": "Root Beer - SunSip",
     "slug": "sunsip-12-pack-root-beer",
-    "sku": "TON-GUT-0030",
+    "sku": "VAY-GUT-0030",
     "description": "Enjoy this creamy, sweet and slightly spiced root beer that you’ll soon  make your new bubbly bestie.",
     "longDescription": "Enjoy this creamy, sweet and slightly spiced root beer that you’ll soon  make your new bubbly bestie.",
     "price": 3395,
@@ -9744,23 +6437,14 @@ export const products: Product[] = [
         "available": true
       }
     ],
-    "materials": [
-      "Probiotic Cultures",
-      "Prebiotic Fiber",
-      "Apple Cider Vinegar",
-      "Inulin",
-      "Digestive Enzymes"
-    ],
-    "specs": {
-      "Servings": "15",
-      "CFU": "10 Billion",
-      "Prebiotic": "3g",
-      "Sugar": "2g"
-    },
-    "shippingInfo": "Ships within 1-2 business days.",
-    "returnsInfo": "7-day return window.",
+    "materials": [],
+    "specs": {},
+    "shippingInfo": "Standard US shipping is calculated at checkout. Tax is $0.00.",
+    "returnsInfo": "See our Returns Policy or contact support for purchase-related questions.",
     "reviews": []
   }
 ];
 
 export const allProducts = products;
+
+

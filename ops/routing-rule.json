@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "139717ad96264a15882344fdfb858d33",
+    "tag": "139717ad96264a15882344fdfb858d33",
+    "name": "Support to Gmail",
+    "matchers": [
+      {
+        "type": "literal",
+        "field": "to",
+        "value": "support@vaylencommerce.com"
+      }
+    ],
+    "actions": [
+      {
+        "type": "forward",
+        "value": [
+          "conniesclng@gmail.com"
+        ]
+      }
+    ],
+    "enabled": true,
+    "priority": 0,
+    "source": "api"
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

@@ -1,0 +1,28 @@
+[Unit]
+Description=Vaylen Commerce storefront
+After=network.target
+
+[Service]
+Type=simple
+User=vaylen
+Group=vaylen
+WorkingDirectory=/var/www/vaylencommerce/current
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3208
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/opt/vaylen/node-v22.23.2-linux-x64/bin/node server.js
+Restart=on-failure
+RestartSec=5
+MemoryMax=384M
+CPUQuota=80%
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/vaylencommerce
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target
+

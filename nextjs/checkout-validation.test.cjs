@@ -1,0 +1,12 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const ts = require('typescript');
+const vm = require('node:vm');
+const file = 'lib/checkout-validation.ts';
+const moduleContext = {exports: {}};
+if(fs.existsSync(file)) vm.runInNewContext(ts.transpileModule(fs.readFileSync(file,'utf8'), {compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,moduleContext);
+const validate = moduleContext.exports.validateCheckoutStep;
+test('contact rejects whitespace and invalid email',()=> {assert.equal(typeof validate,'function'); assert.equal(validate(1,{firstName:' ',lastName:'Doe',email:'invalid'}),false)});
+test('valid contact can advance without optional phone',()=> {assert.equal(typeof validate,'function'); assert.equal(validate(1,{firstName:'Jane',lastName:'Doe',email:'jane@example.com'}),true)});
+test('shipping requires a complete US address and ZIP',()=> {assert.equal(typeof validate,'function'); assert.equal(validate(2,{street:'123 Main',city:'Austin',state:'TX',zip:'bad'}),false); assert.equal(validate(2,{street:'123 Main',city:'Austin',state:'TX',zip:'78701'}),true)});
